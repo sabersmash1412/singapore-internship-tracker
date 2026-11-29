@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **335 current or undated listings · 10 older advertised periods · 43 employers with roles**
 
-Last collection: **29 Nov 2026, 23:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **30 Nov 2026, 00:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -611,7 +611,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:spgi | Complete | 0 |
 | workday:salesforce | Complete | 1 |
 | workday:sec | Complete | 0 |
-| workday:sanofi | Complete | 1 |
+| workday:sanofi | Complete | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |

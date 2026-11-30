@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **329 current or undated listings · 12 older advertised periods · 42 employers with roles**
 
-Last collection: **01 Dec 2026, 01:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 02:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Thales | 🆕 IT Security Intern – Process Automation &amp; Analytics | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Micron | 🆕 Intern - HIG HBM Product &amp; System Engineering, Media Health Manufacturing | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471>) | - | 30 Nov 2026 | 30 Nov 2026 |
 | ↳ | 🆕 Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541>) | - | 30 Nov 2026 | 30 Nov 2026 |
 | Agoda | 🆕 \[Tech Cooperative Internship 2027\] Software Engineer in Back End intern (6 months) | [Apply](<https://job-boards.greenhouse.io/agoda/jobs/8416604>) | January – June 2027 / August – December 2027 | 30 Nov 2026 | 30 Nov 2026 |
@@ -184,7 +185,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | 2H University Intern - FR CMOS Device Engineering | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/Intern---FR-CMOS_JR-2503753>) | - | 15 Jan 2026 | 24 Sep 2026 |
 | Applied Materials | College Intern - Process Integration | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern---Process-Integration_R2626676>) | - | 31 Aug 2026 | 24 Sep 2026 |
 | ↳ | College Intern - Process &amp; hardware development in PVD Al chambers for N3,N5 and more advanced nodes. | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern---Process---hardware-development-in-PVD-Al-chambers-for-N3-N5-and-more-advanced-nodes_R2626935>) | - | 07 Sep 2026 | 24 Sep 2026 |
-| ↳ | College Intern - Job Description Metrology, Defect Inspection, and Data Analytics for Die-to-Wafer Hybrid Bonding | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern_R2624343>) | - | 04 Sep 2026 | 24 Sep 2026 |
 | TikTok | Product Operations Project Intern (System &amp; Quality) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7598408632911317253>) | 2026 Start | - | 24 Sep 2026 |
 | ByteDance | Site Reliability Engineer Intern (Video and Edge, CDN Platform) - 2027 Start | [Apply](<https://joinbytedance.com/search/7665225726098098485>) | 2027 Start | - | 24 Sep 2026 |
 | TikTok | Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7666288065149372677>) | 2027 Start | - | 24 Sep 2026 |
@@ -379,6 +379,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Applied Materials | College Intern - Job Description Metrology, Defect Inspection, and Data Analytics for Die-to-Wafer Hybrid Bonding | 01 Dec 2026 | - |
 | Micron | Intern - Data Scientist | 30 Nov 2026 | - |
 | OCBC | Internship: Group Operations and Technology, Risk &amp; Prevention – Technology Risk Management (Technology Risk Assessment &amp; Automation) \[January - May 2027\] | 30 Nov 2026 | - |
 | ↳ | Internship: Group Operations &amp; Technology, Group Technology Services – Data Centre &amp; Disaster Recovery \[January - May 2026\] | 30 Nov 2026 | - |
@@ -620,7 +621,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
 | workday:sonyglobal | Complete | 0 |
-| workday:thales | Complete | 3 |
+| workday:thales | Complete | 4 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |
 | greenhouse:twilio | Complete | 0 |

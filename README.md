@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**334 current or undated listings · 10 older advertised periods · 42 employers with roles**
+**335 current or undated listings · 10 older advertised periods · 43 employers with roles**
 
-Last collection: **30 Nov 2026, 10:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **30 Nov 2026, 11:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Agoda | 🆕 \[Tech Cooperative Internship 2027\] Software Engineer in Back End intern (6 months) | [Apply](<https://job-boards.greenhouse.io/agoda/jobs/8416604>) | January – June 2027 / August – December 2027 | 30 Nov 2026 | 30 Nov 2026 |
 | Micron | Intern – Process Engineering Technician (CVD) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Process-Engineering-Technician--CVD-_JR117867>) | - | 27 Nov 2026 | 27 Nov 2026 |
 | ↳ | Intern - Probe Automation | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Probe-Automation_JR118503>) | - | 27 Nov 2026 | 27 Nov 2026 |
 | ↳ | Intern - Manufacturing CVD Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-CVD-Technician_JR118495>) | - | 27 Nov 2026 | 27 Nov 2026 |
@@ -480,7 +481,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 3 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 1 |
-| bytedance:tiktok | ⚠️ Incomplete — previous listings retained | 69 |
+| bytedance:tiktok | Complete | 133 |
 | bytedance:bytedance | Complete | 34 |
 | shopee:shopee | Complete | 34 |
 | sea:sea | Complete | 7 |
@@ -496,7 +497,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 5 |
 | apple:apple | Complete | 4 |
-| greenhouse:agoda | Complete | 0 |
+| greenhouse:agoda | Complete | 1 |
 | ashby:airwallex | Complete | 0 |
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:binance | Complete | 0 |

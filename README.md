@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **332 current or undated listings · 10 older advertised periods · 42 employers with roles**
 
-Last collection: **30 Nov 2026, 18:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **30 Nov 2026, 19:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -364,7 +364,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | --- | --- | --- | --- | --- | --- |
 | Shopee | Business Intelligence (BI) Intern – Cross Border E-commerce (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02203104/1>) | Summer 2026 | - | 21 Oct 2026 |
 | OCBC | Internship: Group Operations &amp; Technology, Group Technology Services – Data Centre &amp; Disaster Recovery \[January - May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Technology-Services---Data-Centre---Disaster-Recovery--January---May-2026-_JR00011135>) | January - May 2026 | 18 Sep 2026 | 24 Sep 2026 |
-| ↳ | Internship: Group Operations &amp; Technology, Group Engineering – Enterprise Data Management \[January - May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January - May 2026 | 18 Sep 2026 | 24 Sep 2026 |
+| ↳ | Internship: Group Operations &amp; Technology, Group Engineering, Enterprise Data Management \[January to May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January to May 2026 | 30 Nov 2026 | 24 Sep 2026 |
 | TikTok | Data Business Analyst Project Intern - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7566216972465441029>) | 2025 Start | - | 24 Sep 2026 |
 | ↳ | Data Business Analyst Project Intern (Global Business Solutions) - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7567289549716769029>) | 2025 Start | - | 24 Sep 2026 |
 | ↳ | AI Moderation Analyst Project Intern (TikTok Safety Product) - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7555897524908067090>) | 2025 Start | - | 24 Sep 2026 |
@@ -487,7 +487,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | sea:sea | Complete | 7 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | Complete | 1 |
-| workday:ocbc | ⚠️ Incomplete — previous listings retained | 10 |
+| workday:ocbc | Complete | 10 |
 | workday:uobgroup | Complete | 2 |
 | workday:amat | Complete | 5 |
 | workday:globalfoundries | Complete | 9 |

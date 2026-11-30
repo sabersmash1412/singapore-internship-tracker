@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**333 current or undated listings · 10 older advertised periods · 42 employers with roles**
+**332 current or undated listings · 10 older advertised periods · 42 employers with roles**
 
-Last collection: **30 Nov 2026, 18:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **30 Nov 2026, 18:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -92,7 +92,6 @@ These roles remain listed in employer sources; confirm application availability 
 | Amazon | HW Commodity Specialist Intern, Data Center Sourcing and Procurement | [Apply](<https://www.amazon.jobs/en/jobs/10591956/hw-commodity-specialist-intern-data-center-sourcing-and-procurement>) | Jan 2027 - June 2027 | 29 Oct 2026 | 29 Oct 2026 |
 | Funding Societies &#124; Modalku Group | Finance Intern (Finance &amp; Automation) | [Apply](<https://apply.workable.com/j/F014CE7ACA>) | - | 28 Oct 2026 | 28 Oct 2026 |
 | Bosch | Intern, HVAC AI Research | [Apply](<https://jobs.smartrecruiters.com/BoschGroup/744000158270689>) | - | 28 Oct 2026 | 28 Oct 2026 |
-| HP | College Intern - Firmware Engineering | [Apply](<https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Firmware-Engineering_UNI5128-1>) | January 2027 Start | 28 Oct 2026 | 28 Oct 2026 |
 | TikTok | Data Science Project Intern (TikTok LIVE) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7701293147020052741>) | 2026 Start | - | 28 Oct 2026 |
 | Shopee | Product Operations Intern , Data Infrastructure (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02206543/1>) | Spring 2027 | - | 28 Oct 2026 |
 | ↳ | Backend Engineer Intern, Engineering Infra - AZPE (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02206556/1>) | Spring 2027 | - | 28 Oct 2026 |
@@ -381,6 +380,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| HP | College Intern - Firmware Engineering | 30 Nov 2026 | - |
 | UOB | GenAI and Data Analytics Intern (Mar - July 2027) | 30 Nov 2026 | - |
 | EPOS | Sales Operations &amp; Automation Intern | 30 Nov 2026 | - |
 | Sanofi | Audit Data Analytics Intern | 30 Nov 2026 | - |
@@ -485,9 +485,9 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | bytedance:bytedance | Complete | 34 |
 | shopee:shopee | Complete | 34 |
 | sea:sea | Complete | 7 |
-| govtech:internships | Complete | 121 |
+| govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | Complete | 1 |
-| workday:ocbc | ⚠️ Incomplete — previous listings retained | 11 |
+| workday:ocbc | ⚠️ Incomplete — previous listings retained | 10 |
 | workday:uobgroup | Complete | 2 |
 | workday:amat | Complete | 5 |
 | workday:globalfoundries | Complete | 9 |
@@ -553,7 +553,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:broadcom | Complete | 0 |
 | workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
-| workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:citi | Complete | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
 | greenhouse:cockroachlabs | Complete | 0 |
 | lever:coins | Complete | 0 |

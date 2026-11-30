@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **329 current or undated listings · 12 older advertised periods · 42 employers with roles**
 
-Last collection: **01 Dec 2026, 03:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 03:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -587,7 +587,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | Complete | 0 |
 | workday:jci | Complete | 2 |
-| workday:kla | ⚠️ Incomplete — previous listings retained | 2 |
+| workday:kla | Complete | 2 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | Complete | 0 |

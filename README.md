@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**332 current or undated listings · 9 older advertised periods · 42 employers with roles**
+**329 current or undated listings · 12 older advertised periods · 42 employers with roles**
 
-Last collection: **30 Nov 2026, 23:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 00:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -116,8 +116,7 @@ These roles remain listed in employer sources; confirm application availability 
 | Marvell | Silicon Photonics Intern | [Apply](<https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Singapore/Silicon-Photonics-Intern_2604444>) | - | 21 Oct 2026 | 21 Oct 2026 |
 | Shopee | Regional Large Language Model (LLM) Agent &amp; Prompt Engineering Intern (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02202617/1>) | Spring 2027 | - | 21 Oct 2026 |
 | Johnson Controls | Business Intern, Business Analytics | [Apply](<https://jci.wd5.myworkdayjobs.com/JCI/job/Singapore-Singapore-Singapore/Business-Intern--Business-Analytics_WD30283076>) | - | 21 Oct 2026 | 21 Oct 2026 |
-| Shopee | Data Analytics Intern - Brand Analytics, Regional Brand Partnerships (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02202299/1>) | Fall 2026 | - | 21 Oct 2026 |
-| ↳ | Business Intelligence Intern (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02201780/1>) | Spring 2027 | - | 20 Oct 2026 |
+| Shopee | Business Intelligence Intern (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02201780/1>) | Spring 2027 | - | 20 Oct 2026 |
 | Apple | Hardware Technology Intern, Singapore | [Apply](<https://jobs.apple.com/en-us/details/200690041-3278/hardware-technology-intern-singapore>) | - | 19 Oct 2026 | 20 Oct 2026 |
 | Tower Research Capital | Software Engineer, C++ - 6 Month Internship Opportunity | [Apply](<https://www.tower-research.com/open-positions/?gh_jid=8299894>) | - | 19 Oct 2026 | 19 Oct 2026 |
 | Amazon | Data Center Infrastructure Engineering Intern, Colocation Regional Engineering | [Apply](<https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering>) | Jan 2027 – June 2027 | 06 Oct 2026 | 17 Oct 2026 |
@@ -312,9 +311,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | AI Agent Algorithm Engineer Intern (Global E-Commerce, Conversational AI) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7666284293297506565>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | AI Agent Algorithm Engineer Intern (Global E-Commerce, Affiliate) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7666287860598081845>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | AI Agent Algorithm Engineer Intern (Global E-Commerce, Affiliate) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7666280347193477429>) | 2027 Start | - | 24 Sep 2026 |
-| Shopee | Workflow Automation Intern - People Team (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02120446/1>) | Fall 2026 | - | 24 Sep 2026 |
-| ↳ | Product Analyst Intern, Traffic &amp; Content - Business Intelligence AI Bot (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02126202/1>) | Fall 2026 | - | 24 Sep 2026 |
-| ↳ | Business Data Analyst Intern - Commercial Management, Business Development (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J00250728/1>) | Spring 2027 | - | 24 Sep 2026 |
+| Shopee | Business Data Analyst Intern - Commercial Management, Business Development (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J00250728/1>) | Spring 2027 | - | 24 Sep 2026 |
 | ↳ | Automation Operational Technology (OT) Engineer Intern - Regional Logistics | [Apply](<https://careers.shopee.sg/job-detail/J00382881/1>) | - | - | 24 Sep 2026 |
 | Sea | Security Engineering Intern | [Apply](<https://career.sea.com/position/J02180598>) | - | - | 24 Sep 2026 |
 | ↳ | IT Support intern (6 months) | [Apply](<https://career.sea.com/position/J02172545>) | - | - | 24 Sep 2026 |
@@ -354,7 +351,7 @@ These roles remain listed in employer sources; confirm application availability 
 | DRW | Quantitative Research Intern | [Apply](<https://job-boards.greenhouse.io/drweng/jobs/8014915>) | - | 13 Jul 2026 | 21 Sep 2026 |
 
 <details>
-<summary>Older advertised periods — verify intake (9)</summary>
+<summary>Older advertised periods — verify intake (12)</summary>
 
 These roles remain listed by employers, but their advertised periods appear to have passed. They are retained here for reference and in the data downloads; this does not mean applications are closed.
 
@@ -363,11 +360,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
 | Shopee | Business Intelligence (BI) Intern – Cross Border E-commerce (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02203104/1>) | Summer 2026 | - | 21 Oct 2026 |
+| ↳ | Data Analytics Intern - Brand Analytics, Regional Brand Partnerships (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02202299/1>) | Fall 2026 | - | 21 Oct 2026 |
 | OCBC | Internship: Group Operations &amp; Technology, Group Engineering, Enterprise Data Management \[January to May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January to May 2026 | 30 Nov 2026 | 24 Sep 2026 |
 | TikTok | Data Business Analyst Project Intern - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7566216972465441029>) | 2025 Start | - | 24 Sep 2026 |
 | ↳ | Data Business Analyst Project Intern (Global Business Solutions) - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7567289549716769029>) | 2025 Start | - | 24 Sep 2026 |
 | ↳ | AI Moderation Analyst Project Intern (TikTok Safety Product) - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7555897524908067090>) | 2025 Start | - | 24 Sep 2026 |
-| Shopee | Operations &amp; Data Analytics Intern, Regional SPX Express (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02114868/1>) | Summer 2026 | - | 24 Sep 2026 |
+| Shopee | Workflow Automation Intern - People Team (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02120446/1>) | Fall 2026 | - | 24 Sep 2026 |
+| ↳ | Product Analyst Intern, Traffic &amp; Content - Business Intelligence AI Bot (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02126202/1>) | Fall 2026 | - | 24 Sep 2026 |
+| ↳ | Operations &amp; Data Analytics Intern, Regional SPX Express (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02114868/1>) | Summer 2026 | - | 24 Sep 2026 |
 | ↳ | Data Analyst Intern - Business Intelligence, Regional Logistics (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02059847/1>) | Summer 2026 | - | 24 Sep 2026 |
 | ↳ | Data &amp; Insights Intern - President's Office (Spring 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02064723/1>) | Spring 2026 | - | 24 Sep 2026 |
 | ↳ | AI Automation &amp; Operations Intelligence Intern - Regional SPX Express (Spring 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02105769/1>) | Spring 2026 | - | 24 Sep 2026 |

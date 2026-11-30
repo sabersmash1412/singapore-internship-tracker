@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**332 current or undated listings · 10 older advertised periods · 42 employers with roles**
+**333 current or undated listings · 9 older advertised periods · 42 employers with roles**
 
-Last collection: **30 Nov 2026, 19:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **30 Nov 2026, 19:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,8 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Micron | 🆕 Intern - HIG HBM Product &amp; System Engineering, Media Health Manufacturing | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471>) | - | 30 Nov 2026 | 30 Nov 2026 |
+| ↳ | 🆕 Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541>) | - | 30 Nov 2026 | 30 Nov 2026 |
 | Agoda | 🆕 \[Tech Cooperative Internship 2027\] Software Engineer in Back End intern (6 months) | [Apply](<https://job-boards.greenhouse.io/agoda/jobs/8416604>) | January – June 2027 / August – December 2027 | 30 Nov 2026 | 30 Nov 2026 |
 | Micron | Intern – Process Engineering Technician (CVD) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Process-Engineering-Technician--CVD-_JR117867>) | - | 27 Nov 2026 | 27 Nov 2026 |
 | ↳ | Intern - Probe Automation | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Probe-Automation_JR118503>) | - | 27 Nov 2026 | 27 Nov 2026 |
@@ -127,7 +129,6 @@ These roles remain listed in employer sources; confirm application availability 
 | Grab | Intern, Software Engineer - Backend | [Apply](<https://jobs.smartrecruiters.com/Grab/744000155671079>) | - | 15 Oct 2026 | 15 Oct 2026 |
 | Amazon | Control Engineer Intern, AWS Data Center Controls Deployment &amp; Services team | [Apply](<https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team>) | Jan 2027 - June 2027 | 15 Oct 2026 | 15 Oct 2026 |
 | Shopee | Data Governance Intern (President's Office) (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02199842/1>) | Spring 2027 | - | 14 Oct 2026 |
-| OCBC | Internship: Group Operations and Technology, Risk &amp; Prevention – Technology Risk Management (Technology Risk Assessment &amp; Automation) \[January - May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations-and-Technology--Risk---Prevention---Technology-Risk-Management--January---May-2027-_JR00011046>) | - | 13 Oct 2026 | 13 Oct 2026 |
 | Applied Materials | College intern - Process development in degas, preclean, PVD chambers for RLD/Bump application | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-intern---Process-development-in-degas--preclean--PVD-chambers-for-RLD-Bump-application_R2630102>) | - | 13 Oct 2026 | 13 Oct 2026 |
 | Marvell | Quality Systems Intern - Bachelor's Degree | [Apply](<https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Singapore/Quality-Systems-Intern---Bachelor-s-Degree_2603821>) | - | 09 Oct 2026 | 09 Oct 2026 |
 | TikTok | AI Agent Project Intern (Open Platform) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7691567961421728053>) | 2026 Start | - | 01 Oct 2026 |
@@ -354,7 +355,7 @@ These roles remain listed in employer sources; confirm application availability 
 | DRW | Quantitative Research Intern | [Apply](<https://job-boards.greenhouse.io/drweng/jobs/8014915>) | - | 13 Jul 2026 | 21 Sep 2026 |
 
 <details>
-<summary>Older advertised periods — verify intake (10)</summary>
+<summary>Older advertised periods — verify intake (9)</summary>
 
 These roles remain listed by employers, but their advertised periods appear to have passed. They are retained here for reference and in the data downloads; this does not mean applications are closed.
 
@@ -363,8 +364,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
 | Shopee | Business Intelligence (BI) Intern – Cross Border E-commerce (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02203104/1>) | Summer 2026 | - | 21 Oct 2026 |
-| OCBC | Internship: Group Operations &amp; Technology, Group Technology Services – Data Centre &amp; Disaster Recovery \[January - May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Technology-Services---Data-Centre---Disaster-Recovery--January---May-2026-_JR00011135>) | January - May 2026 | 18 Sep 2026 | 24 Sep 2026 |
-| ↳ | Internship: Group Operations &amp; Technology, Group Engineering, Enterprise Data Management \[January to May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January to May 2026 | 30 Nov 2026 | 24 Sep 2026 |
+| OCBC | Internship: Group Operations &amp; Technology, Group Engineering, Enterprise Data Management \[January to May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January to May 2026 | 30 Nov 2026 | 24 Sep 2026 |
 | TikTok | Data Business Analyst Project Intern - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7566216972465441029>) | 2025 Start | - | 24 Sep 2026 |
 | ↳ | Data Business Analyst Project Intern (Global Business Solutions) - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7567289549716769029>) | 2025 Start | - | 24 Sep 2026 |
 | ↳ | AI Moderation Analyst Project Intern (TikTok Safety Product) - 2025 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7555897524908067090>) | 2025 Start | - | 24 Sep 2026 |
@@ -380,6 +380,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| OCBC | Internship: Group Operations and Technology, Risk &amp; Prevention – Technology Risk Management (Technology Risk Assessment &amp; Automation) \[January - May 2027\] | 30 Nov 2026 | - |
+| ↳ | Internship: Group Operations &amp; Technology, Group Technology Services – Data Centre &amp; Disaster Recovery \[January - May 2026\] | 30 Nov 2026 | - |
 | HP | College Intern - Firmware Engineering | 30 Nov 2026 | - |
 | UOB | GenAI and Data Analytics Intern (Mar - July 2027) | 30 Nov 2026 | - |
 | EPOS | Sales Operations &amp; Automation Intern | 30 Nov 2026 | - |
@@ -492,7 +494,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:amat | Complete | 5 |
 | workday:globalfoundries | Complete | 9 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | Complete | 14 |
+| workday:micron | Complete | 16 |
 | workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 5 |

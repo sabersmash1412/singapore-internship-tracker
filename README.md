@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**329 current or undated listings · 12 older advertised periods · 42 employers with roles**
+**330 current or undated listings · 12 older advertised periods · 42 employers with roles**
 
-Last collection: **01 Dec 2026, 07:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 08:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Micron | 🆕 Intern - Advanced Packaging Technology Development Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Thales | 🆕 IT Security Intern – Process Automation &amp; Analytics | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Micron | 🆕 Intern - HIG HBM Product &amp; System Engineering, Media Health Manufacturing | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471>) | - | 30 Nov 2026 | 30 Nov 2026 |
 | ↳ | 🆕 Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541>) | - | 30 Nov 2026 | 30 Nov 2026 |
@@ -495,7 +496,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:amat | Complete | 4 |
 | workday:globalfoundries | Complete | 9 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | Complete | 15 |
+| workday:micron | Complete | 16 |
 | workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 5 |
@@ -561,7 +562,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:cockroachlabs | Complete | 0 |
 | lever:coins | Complete | 0 |
 | workable:covergo | Complete | 0 |
-| ashby:cursor | Complete | 0 |
+| ashby:cursor | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:deepgram | Complete | 0 |
 | smartrecruiters:DeliveryHero | Complete | 0 |
 | workday:disney | ⚠️ Incomplete — previous listings retained | 0 |
@@ -631,7 +632,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:zscaler | Complete | 0 |
 | successfactors:singtel | Complete | 4 |
 | successfactors:stengg | ⚠️ Incomplete — previous listings retained | 0 |
-| successfactors:temasek | Complete | 5 |
+| successfactors:temasek | ⚠️ Incomplete — previous listings retained | 0 |
 
 A failed source can leave older listings visible. Check the collection date above and confirm availability on the employer’s page.
 

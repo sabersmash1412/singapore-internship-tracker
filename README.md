@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **289 current or undated listings · 9 older advertised periods · 42 employers with roles**
 
-Last collection: **01 Dec 2026, 16:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 17:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -59,6 +59,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Product Marketing Intern (AI Wearables) | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Product-Marketing-Intern--AI-Wearables-_JR2026008073>) | Jan 2027 - Jun 2027 | 20 Nov 2026 | 20 Nov 2026 |
 | UOB | AI Automation Intern (Dec to June 2027) | [Apply](<https://uobgroup.wd3.myworkdayjobs.com/UOBExternal/job/Central-Region-City-Area/AI-Automation-Intern--Dec-to-June-2027-_JR100964>) | Dec to June 2027 | 11 Nov 2026 | 20 Nov 2026 |
 | TikTok | Service Operations and AI Project Intern (TikTok Shop) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7657369607011387701>) | 2027 Start | - | 20 Nov 2026 |
+| ↳ | Search Security Strategy Project Intern (TikTok-Platform Responsibility-Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7704206873113069877>) | 2027 Start | - | 20 Nov 2026 |
 | ↳ | LLM / Dataset Operations Project Intern (TikTok Live) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7706052848276654341>) | 2027 Start | - | 20 Nov 2026 |
 | ↳ | Data R&amp;D Full-Stack / AI Agent Project Intern (Data Product) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7709338932793919797>) | 2027 Start | - | 20 Nov 2026 |
 | ↳ | AI Agent &amp; Automation Project Intern (TikTok Live) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7706052508166261045>) | 2027 Start | - | 20 Nov 2026 |
@@ -171,7 +172,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Intern - F10 CVD PEE | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---F10-CVD-PEE_JR97726>) | - | 03 Aug 2026 | 24 Sep 2026 |
 | Apple | Information Security Internship Program (FY27 Summer Intake) | [Apply](<https://jobs.apple.com/en-us/details/200684585-3278/information-security-internship-program-fy27-summer-intake>) | - | 18 Sep 2026 | 24 Sep 2026 |
 | ↳ | 2027 Apple Internship - Information Systems and Technology | [Apply](<https://jobs.apple.com/en-us/details/200675982-3278/2027-apple-internship-information-systems-and-technology>) | - | 04 Nov 2026 | 24 Sep 2026 |
-| Amazon | Software Developer Intern, Field Innovation, Security Search and Observability (SSO) | [Apply](<https://www.amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso>) | Jan 2027 - June 2027 | 16 Sep 2026 | 24 Sep 2026 |
 | AMD | 2027 Term 1 Internship – Advanced Packaging Optical Characterization Intern | [Apply](<https://careers.amd.com/students/jobs/92029>) | Jan 2027 Start | 03 Sep 2026 | 24 Sep 2026 |
 | GlobalFoundries | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Science-Park/Technology-Development-Engineer-Intern--Silicon-Photonics---Jan-Jun-2027-_JR-2604281>) | Jan-Jun 2027 | 27 Aug 2026 | 24 Sep 2026 |
 | ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Science-Park/Technology-Development-Engineer-Intern--Silicon-Photonics---Jan-Jun-2027-_JR-2604277-1>) | Jan-Jun 2027 | 27 Aug 2026 | 24 Sep 2026 |
@@ -336,8 +336,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Amazon | Software Developer Intern, Field Innovation, Security Search and Observability (SSO) | 01 Dec 2026 | - |
 | TikTok | Data Product Project Intern (TikTok Platform Responsibility) - 2026 Start | 01 Dec 2026 | - |
-| ↳ | Search Security Strategy Project Intern (TikTok-Platform Responsibility-Search) - 2026 start | 01 Dec 2026 | - |
 | ↳ | AI Agent Project Intern (Open Platform) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | Data Analyst Project Intern (Measurement, CALM) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | Platform Governance Operations (AI) Project Intern (TikTok Shop) 2026 Start | 01 Dec 2026 | - |
@@ -487,7 +487,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 3 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 1 |
-| bytedance:tiktok | Complete | 93 |
+| bytedance:tiktok | Complete | 94 |
 | bytedance:bytedance | Complete | 30 |
 | shopee:shopee | Complete | 34 |
 | sea:sea | Complete | 7 |
@@ -553,7 +553,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:airbnb | Complete | 0 |
 | workday:analogdevices | Complete | 0 |
 | greenhouse:anthropic | Complete | 0 |
-| workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:autodesk | Complete | 0 |
 | workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | Complete | 0 |
@@ -634,7 +634,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:zscaler | Complete | 0 |
 | successfactors:singtel | Complete | 4 |
 | successfactors:stengg | ⚠️ Incomplete — previous listings retained | 0 |
-| successfactors:temasek | ⚠️ Incomplete — previous listings retained | 4 |
+| successfactors:temasek | Complete | 4 |
 
 A failed source can leave older listings visible. Check the collection date above and confirm availability on the employer’s page.
 

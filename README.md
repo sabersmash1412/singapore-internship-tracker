@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**323 current or undated listings · 12 older advertised periods · 42 employers with roles**
+**315 current or undated listings · 12 older advertised periods · 42 employers with roles**
 
-Last collection: **01 Dec 2026, 13:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 14:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -195,9 +195,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Content Understanding LLM Algorithm Engineer Intern (Global E-Commerce) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7666293667077884165>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Content Understanding LLM Algorithm Engineer Intern (Global E-Commerce) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7666284355457485061>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Algorithm Engineer Intern (Global Live Operation Intelligence) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7663392443006486837>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | Algorithm Engineer Intern (Global Live Operation Intelligence) - 2026 Start (PHD) | [Apply](<https://lifeattiktok.com/search/7533124079211399432>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Algorithm Engineer Intern (Global Live - Strategy) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7663388217185470773>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | Algorithm Engineer Intern (Global Live - Strategy) - 2026 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7533083363810330887>) | 2026 Start | - | 24 Sep 2026 |
 | ByteDance | Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start (PhD) | [Apply](<https://joinbytedance.com/search/7686118292033079557>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Algorithm Engineer Intern (Global Payment) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668263351736289541>) | 2027 Start | - | 24 Sep 2026 |
 | OCBC | Internship: Group Risk Management, Group Risk Portfolio Management, Provision &amp; Capital Analytics \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Risk-Management--Group-Risk-Portfolio-Management--Provision---Capital-Analytics--Jan-to-May-2027-_JR00010979-1>) | Jan to May 2027 | 14 Sep 2026 | 24 Sep 2026 |
@@ -220,13 +218,11 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Product Manager Intern (AI &amp; Ecosystem Governance - TikTok LIVE) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7681183714051131701>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Platform Governance Operations (AI) Project Intern (TikTok Shop) 2026 Start | [Apply](<https://lifeattiktok.com/search/7673073983383292165>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | PR Data Science Project Intern (TikTok Platform Responsibility) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7595507388230568245>) | 2026 Start | - | 24 Sep 2026 |
-| ↳ | Multimodal Algo Researcher Intern (AI Innovation Center) - 2026 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7533507587720726791>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Multimodal Algo Researcher (AI Innovation Center) Intern - 2026 Soaring Star Talent Program | [Apply](<https://lifeattiktok.com/search/7594678245917428021>) | - | - | 24 Sep 2026 |
 | ↳ | Mobile Software Engineer Intern (Social) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665622826842327349>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Ops Engineer Intern (Ads Infra) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7668640146350393653>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Project Intern（TikTok Search）- 2026 Start（BS/MS） | [Apply](<https://lifeattiktok.com/search/7613301688317315381>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Project Intern (MultiModal ML Direction) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7595882041935055157>) | 2026 Start | - | 24 Sep 2026 |
-| ↳ | Machine Learning Engineer Intern (Trust &amp; Safety) - 2026 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7533150108277623048>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (TikTok Shop - SEA) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7668565665540917557>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (TikTok Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667906209610139957>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (TikTok BRIC Account Security) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7662623341929630005>) | 2027 Start | - | 24 Sep 2026 |
@@ -245,7 +241,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Logistics Risk Data Analyst Project Intern (TikTok Shop) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7669999950226524421>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7667907655215073589>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667907101154429189>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | LLM Algorithm Research Scientist Code AI Intern (AI Innovation Center) - 2026 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7533509326340049159>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | LLM Algorithm Research Scientist - Code AI intern (AI Innovation Center) - 2026 Soaring Star Talent Program | [Apply](<https://lifeattiktok.com/search/7594673408735349045>) | - | - | 24 Sep 2026 |
 | ↳ | Infrastructure Engineer Intern (TikTok Recommendation Architecture) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7667911662326761781>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | IPR Governance &amp; Data Analytics Project Intern (TikTok Shop) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7573984180993444149>) | 2026 Start | - | 24 Sep 2026 |
@@ -276,7 +271,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Backend Software Engineer Intern (Global LIVE Fund Safety) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7663396538815826229>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Backend Software Engineer Intern (Global LIVE Data Platform) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7663398719949687045>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Backend Engineer Intern (TikTok Shop - Europe) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7668567025010690357>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | Backend Engineer Intern (TikTok Recommendation Architecture) - 2026 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7532073373783853320>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Backend Engineer Intern (Data Platform, Global E-Commerce) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7664888369046620469>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Anti-Fraud Data Science Project Intern (TikTok Shop) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7669999474383358261>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Android Software Engineer Intern (Global LIVE Platform) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7672395757573474565>) | 2027 Start | - | 24 Sep 2026 |
@@ -287,7 +281,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | AI Product Design Intern (TikTok-Design)-2027 Start | [Apply](<https://lifeattiktok.com/search/7667861682171611397>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | AI Model and Agent Operation Project Intern (Business Integrity) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7685635965980821813>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | AI Model and Agent Operation Project Intern (Business Integrity) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7668214722702018869>) | 2026 Start | - | 24 Sep 2026 |
-| ↳ | AI Machine Learning Engineer Intern (TikTok Search) - 2026 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7531716084228278536>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | AI Infrastructure Optimization Engineer Intern (TikTok Global E-Commerce Recommendation &amp; Search Architecture) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667913284194928901>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | AI Infrastructure Engineer Intern (TikTok Recommendation Architecture) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667910087274301701>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | AI Infrastructure Engineer Intern (TikTok Live Recommendation Architecture) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667916199981025589>) | 2027 Start | - | 24 Sep 2026 |
@@ -325,7 +318,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Network Engineer Intern (Network Infrastructure) - 2027 Start | [Apply](<https://joinbytedance.com/search/7667819770592790789>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Model Safety Policy Project Intern (AI Data &amp; Safety) - 2026 Start | [Apply](<https://joinbytedance.com/search/7673402880483346693>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (Global E-Commerce, Search) - 2027 Start | [Apply](<https://joinbytedance.com/search/7686120054081014069>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | Large Model Algorithm Engineer Intern (Data Model) - 2026 Start (PHD) | [Apply](<https://joinbytedance.com/search/7530952054316910866>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Frontend Development Software Engineer Intern (BytePlus) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668280355758147893>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start | [Apply](<https://joinbytedance.com/search/7667826799736703237>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Data Science Intern (Global Payment) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668305691418315061>) | 2027 Start | - | 24 Sep 2026 |
@@ -373,6 +365,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| TikTok | LLM Algorithm Research Scientist Code AI Intern (AI Innovation Center) - 2026 Start (PhD) | 01 Dec 2026 | - |
+| ↳ | Multimodal Algo Researcher Intern (AI Innovation Center) - 2026 Start (PhD) | 01 Dec 2026 | - |
+| ↳ | Machine Learning Engineer Intern (Trust &amp; Safety) - 2026 Start (PhD) | 01 Dec 2026 | - |
+| ↳ | Algorithm Engineer Intern (Global Live Operation Intelligence) - 2026 Start (PHD) | 01 Dec 2026 | - |
+| ↳ | Algorithm Engineer Intern (Global Live - Strategy) - 2026 Start (PhD) | 01 Dec 2026 | - |
+| ↳ | Backend Engineer Intern (TikTok Recommendation Architecture) - 2026 Start (PhD) | 01 Dec 2026 | - |
+| ↳ | AI Machine Learning Engineer Intern (TikTok Search) - 2026 Start (PhD) | 01 Dec 2026 | - |
+| ByteDance | Large Model Algorithm Engineer Intern (Data Model) - 2026 Start (PHD) | 01 Dec 2026 | - |
 | TikTok | Data Infrastructure &amp; Analysis Project Intern (Evaluation and Investigation) - 2027 Start | 01 Dec 2026 | - |
 | ↳ | Data Analyst Project Intern (Eco &amp; Social Creation) - 2026 Start (BS/MS) | 01 Dec 2026 | - |
 | ↳ | Data Operations - AI Data Operations Project Intern (PGC &amp; Emerging Products) - 2026 Start (BS/MS） | 01 Dec 2026 | - |
@@ -485,8 +485,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 3 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 1 |
-| bytedance:tiktok | Complete | 121 |
-| bytedance:bytedance | Complete | 33 |
+| bytedance:tiktok | Complete | 93 |
+| bytedance:bytedance | Complete | 30 |
 | shopee:shopee | Complete | 34 |
 | sea:sea | Complete | 7 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |

@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **323 current or undated listings · 12 older advertised periods · 42 employers with roles**
 
-Last collection: **01 Dec 2026, 13:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 13:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -262,7 +262,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Data Analyst Project Intern (TikTok Shop) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7592508772818946309>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Data Analyst Project Intern (Safety Model Operations) - 2026 Start（BS/MS） | [Apply](<https://lifeattiktok.com/search/7591813115424246069>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Data Analyst Project Intern (Measurement, CALM) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7677522750321838341>) | 2026 Start | - | 24 Sep 2026 |
-| ↳ | Data Analyst Project Intern (Automation &amp; Business Insights) - 2026 Start (BS/MS） | [Apply](<https://lifeattiktok.com/search/7637462393886411061>) | 2026 Start | - | 24 Sep 2026 |
+| ↳ | Data Analyst Project Intern (Automation &amp; Business Insights) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7637462393886411061>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Data Analyst Intern (Measurement, CALM) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7677519435083467061>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Cybersecurity Engineer Project Intern (TikTok Shop) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7674823238794873093>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Business Analytics Project Intern (TikTok Shop) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7611409566349592837>) | 2026 Start | - | 24 Sep 2026 |
@@ -485,8 +485,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 3 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 1 |
-| bytedance:tiktok | Complete | 128 |
-| bytedance:bytedance | Complete | 34 |
+| bytedance:tiktok | Complete | 121 |
+| bytedance:bytedance | Complete | 33 |
 | shopee:shopee | Complete | 34 |
 | sea:sea | Complete | 7 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
@@ -506,7 +506,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:binance | Complete | 0 |
 | greenhouse:bitgo | Complete | 0 |
-| smartrecruiters:BoschGroup | ⚠️ Incomplete — previous listings retained | 0 |
+| smartrecruiters:BoschGroup | Complete | 1 |
 | ashby:cantina | Complete | 0 |
 | smartrecruiters:CarousellGroup | Complete | 1 |
 | ashby:clickhouse | Complete | 0 |

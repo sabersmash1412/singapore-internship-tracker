@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**289 current or undated listings · 9 older advertised periods · 42 employers with roles**
+**290 current or undated listings · 9 older advertised periods · 43 employers with roles**
 
-Last collection: **01 Dec 2026, 17:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **01 Dec 2026, 17:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Sea | 🆕 System Automation &amp; Assurance Internship (6 months) | [Apply](<https://career.sea.com/position/J02218538>) | - | - | 01 Dec 2026 |
 | Micron | 🆕 Intern - HIG-HBM Product System Engineering | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | ↳ | 🆕 Intern - Advanced Packaging Technology Design and Data Analysis | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | ↳ | 🆕 Intern - Advanced Packaging Technology Development Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745>) | - | 01 Dec 2026 | 01 Dec 2026 |
@@ -135,8 +136,7 @@ These roles remain listed in employer sources; confirm application availability 
 | Sea | Product Engineer Intern - Backend Focused | [Apply](<https://career.sea.com/position/J02195534>) | Jan 2027 Start | - | 01 Oct 2026 |
 | Micron | Intern - STPG Product System | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---STPG-Product-System_JR111189>) | - | 19 Nov 2026 | 29 Sep 2026 |
 | ByteDance | Security Analyst Project Intern (Global Corporate Security Operations Center) - 2027 Start | [Apply](<https://joinbytedance.com/search/7690422566842386693>) | 2027 Start | - | 29 Sep 2026 |
-| Temasek | RPA &amp; GenAI Automation Intern, Operations (Jan - Jun 2027) | [Apply](<https://jobs.temasek.com.sg/job/RPA-&-GenAI-Automation-Intern%2C-Operations-%28Jan-Jun-2027%29-238891/1369197757/>) | Jan - Jun 2027 | 06 Nov 2026 | 28 Sep 2026 |
-| ↳ | Data &amp; Finance Intern, Finance (Governance &amp; Technology) - Jan - Jun 2027 | [Apply](<https://jobs.temasek.com.sg/job/Data-&-Finance-Intern%2C-Finance-%28Governance-&-Technology%29-Jan-Jun-2027-238891/1369148557/>) | Jan - Jun 2027 | 06 Nov 2026 | 28 Sep 2026 |
+| Temasek | Data &amp; Finance Intern, Finance (Governance &amp; Technology) - Jan - Jun 2027 | [Apply](<https://jobs.temasek.com.sg/job/Data-&-Finance-Intern%2C-Finance-%28Governance-&-Technology%29-Jan-Jun-2027-238891/1369148557/>) | Jan - Jun 2027 | 06 Nov 2026 | 28 Sep 2026 |
 | ↳ | Automation Intern, Financial Management (Jan - Jun 2027) | [Apply](<https://jobs.temasek.com.sg/job/Automation-Intern%2C-Financial-Management-%28Jan-Jun-2027%29-238891/1369154157/>) | Jan - Jun 2027 | 06 Nov 2026 | 28 Sep 2026 |
 | ↳ | AI &amp; Automation Intern, Procurement (Jan - Jun 2027) | [Apply](<https://jobs.temasek.com.sg/job/AI-&-Automation-Intern%2C-Procurement-%28Jan-Jun-2027%29-238891/1369203757/>) | Jan - Jun 2027 | 06 Nov 2026 | 28 Sep 2026 |
 | ↳ | AI &amp; Analytics Intern, Financial Management (Jan - Jun 2027) | [Apply](<https://jobs.temasek.com.sg/job/AI-&-Analytics-Intern%2C-Financial-Management-%28Jan-Jun-2027%29-238891/1369196257/>) | Jan - Jun 2027 | 06 Nov 2026 | 28 Sep 2026 |
@@ -157,6 +157,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Quantitative Researcher Intern, Bachelor's or Master's | [Apply](<https://www.tower-research.com/open-positions/?gh_jid=8168750>) | - | 01 Sep 2026 | 24 Sep 2026 |
 | ↳ | Quantitative Developer Intern | [Apply](<https://www.tower-research.com/open-positions/?gh_jid=8138524>) | - | 18 Aug 2026 | 24 Sep 2026 |
 | Stripe | Software Engineer, Intern | [Apply](<https://stripe.com/jobs/search?gh_jid=8130883>) | - | 07 Sep 2026 | 24 Sep 2026 |
+| SLA Singapore Land Authority | Intern, GeoSpatial Systems &amp; Solutions | [Apply](<https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/SLA-REVENUE-HOUSE-LEVEL-11/Intern--GeoSpatial-Systems---Solutions_JR-10000054096>) | - | 01 Dec 2026 | 24 Sep 2026 |
 | Portcast | Data Analyst Intern | [Apply](<https://jobs.lever.co/portcast/f18cc64e-c34a-416c-b213-62a39906260e>) | - | - | 24 Sep 2026 |
 | Palantir Technologies | Software Engineer, Internship | [Apply](<https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1>) | - | - | 24 Sep 2026 |
 | NCS | \[Uni - Jan till Jun 2027\] Physical AI Security Intern | [Apply](<https://jobs.smartrecruiters.com/NCS3/6000000001344206>) | Jan till Jun 2027 | 24 Aug 2026 | 24 Sep 2026 |
@@ -336,6 +337,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Temasek | RPA &amp; GenAI Automation Intern, Operations (Jan - Jun 2027) | 01 Dec 2026 | - |
 | Amazon | Software Developer Intern, Field Innovation, Security Search and Observability (SSO) | 01 Dec 2026 | - |
 | TikTok | Data Product Project Intern (TikTok Platform Responsibility) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | AI Agent Project Intern (Open Platform) - 2026 Start | 01 Dec 2026 | - |
@@ -408,7 +410,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | YouTrip | Data Analytics Intern | 27 Nov 2026 | - |
 | Applied Materials | College Intern - Process development in PVD Ventura chambers for TSV application | 27 Nov 2026 | - |
 | SLA Singapore Land Authority | Intern, Finance Process Automation | 27 Nov 2026 | - |
-| ↳ | Intern, GeoSpatial Systems &amp; Solutions | 27 Nov 2026 | - |
 | Micron | Intern - Probe Automation | 27 Nov 2026 | - |
 | ↳ | Intern - PEE CVD | 27 Nov 2026 | - |
 | ↳ | Intern - PEE CVD/PVD | 27 Nov 2026 | - |
@@ -490,7 +491,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | bytedance:tiktok | Complete | 94 |
 | bytedance:bytedance | Complete | 30 |
 | shopee:shopee | Complete | 34 |
-| sea:sea | Complete | 7 |
+| sea:sea | Complete | 8 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | Complete | 1 |
 | workday:ocbc | Complete | 10 |
@@ -508,7 +509,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:binance | Complete | 0 |
 | greenhouse:bitgo | Complete | 0 |
-| smartrecruiters:BoschGroup | Complete | 1 |
+| smartrecruiters:BoschGroup | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:cantina | Complete | 0 |
 | smartrecruiters:CarousellGroup | Complete | 1 |
 | ashby:clickhouse | Complete | 0 |
@@ -538,7 +539,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:rubrik | Complete | 0 |
 | smartrecruiters:ServiceNow | Complete | 0 |
 | greenhouse:simplifynext | Complete | 0 |
-| workday:sggovterp | Complete | 0 |
+| workday:sggovterp | Complete | 1 |
 | greenhouse:stripe | Complete | 2 |
 | ashby:supabase | Complete | 0 |
 | greenhouse:thunes | Complete | 0 |

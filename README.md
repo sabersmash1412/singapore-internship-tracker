@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**281 current or undated listings · 9 older advertised periods · 42 employers with roles**
+**280 current or undated listings · 9 older advertised periods · 41 employers with roles**
 
-Last collection: **03 Dec 2026, 00:09 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **03 Dec 2026, 00:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -157,7 +157,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Quantitative Developer Intern | [Apply](<https://www.tower-research.com/open-positions/?gh_jid=8138524>) | - | 18 Aug 2026 | 24 Sep 2026 |
 | Stripe | Software Engineer, Intern | [Apply](<https://stripe.com/jobs/search?gh_jid=8130883>) | - | 07 Sep 2026 | 24 Sep 2026 |
 | SLA Singapore Land Authority | Intern, GeoSpatial Systems &amp; Solutions | [Apply](<https://sggovterp.wd102.myworkdayjobs.com/PublicServiceCareers/job/SLA-REVENUE-HOUSE-LEVEL-11/Intern--GeoSpatial-Systems---Solutions_JR-10000054096>) | - | 01 Dec 2026 | 24 Sep 2026 |
-| Portcast | Data Analyst Intern | [Apply](<https://jobs.lever.co/portcast/f18cc64e-c34a-416c-b213-62a39906260e>) | - | - | 24 Sep 2026 |
 | Palantir Technologies | Software Engineer, Internship | [Apply](<https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1>) | - | - | 24 Sep 2026 |
 | NCS | \[Uni - Jan till Jun 2027\] Physical AI Security Intern | [Apply](<https://jobs.smartrecruiters.com/NCS3/6000000001344206>) | Jan till Jun 2027 | 24 Aug 2026 | 24 Sep 2026 |
 | ↳ | \[Uni - Jan till Jun 2027\] Legal AI Intern | [Apply](<https://jobs.smartrecruiters.com/NCS3/6000000001287841>) | Jan till Jun 2027 | 05 Aug 2026 | 24 Sep 2026 |
@@ -328,6 +327,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Portcast | Data Analyst Intern | 03 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | 02 Dec 2026 | - |
 | ↳ | 2H University Intern - PVD Equipment | 02 Dec 2026 | - |
 | Bosch | Intern, HVAC AI Research | 02 Dec 2026 | - |
@@ -496,11 +496,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 10 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 16 details unavailable | 4 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 19 details unavailable | 2 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
+| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -584,21 +584,21 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 4 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
-| workday:illumina | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
+| workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:jci | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 2 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | Complete | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:mastercard | Complete | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |
 | greenhouse:moloco | Complete | 0 |
@@ -617,7 +617,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:salesforce | Complete | 1 |
+| workday:salesforce | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |

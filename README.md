@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**279 current or undated listings · 9 older advertised periods · 40 employers with roles**
+**278 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **03 Dec 2026, 14:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **03 Dec 2026, 14:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -282,7 +282,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Security Software Engineer Intern (Security Assurance) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668239347681954101>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Production System Engineer Intern (Infrastructure Engineering) - 2027 Start | [Apply](<https://joinbytedance.com/search/7667888875239278853>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Network Reliability Engineer Intern (Network Infrastructure) - 2027 Start | [Apply](<https://joinbytedance.com/search/7675665753714542853>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | Network Engineer Intern (Network Infrastructure) - 2027 Start | [Apply](<https://joinbytedance.com/search/7667819770592790789>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (Global E-Commerce, Search) - 2027 Start | [Apply](<https://joinbytedance.com/search/7686120054081014069>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Frontend Development Software Engineer Intern (BytePlus) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668280355758147893>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Datacenter Operations Engineer (DCO-SG) Intern (Infrastructure Engineering) - 2027 Start | [Apply](<https://joinbytedance.com/search/7667826799736703237>) | 2027 Start | - | 24 Sep 2026 |
@@ -326,6 +325,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| ByteDance | Network Engineer Intern (Network Infrastructure) - 2027 Start | 03 Dec 2026 | - |
 | UOB | GenAI and Data Analytics Intern (Jan - Dec 2027) | 03 Dec 2026 | - |
 | ↳ | AI Automation Intern (Dec to June 2027) | 03 Dec 2026 | - |
 | Portcast | Data Analyst Intern | 03 Dec 2026 | - |
@@ -494,7 +494,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | sea:sea | Complete | 8 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:ocbc | ⚠️ Incomplete — previous listings retained | 2 |
+| workday:ocbc | Complete | 10 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
@@ -552,12 +552,12 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | Complete | 0 |
+| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |

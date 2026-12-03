@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **278 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **03 Dec 2026, 07:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **03 Dec 2026, 08:07 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -23,7 +23,7 @@ These roles remain listed in employer sources; confirm application availability 
 | Sea | 🆕 System Automation &amp; Assurance Internship (6 months) | [Apply](<https://career.sea.com/position/J02218538>) | - | - | 01 Dec 2026 |
 | Micron | 🆕 Intern - HIG-HBM Product System Engineering | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | ↳ | 🆕 Intern - Advanced Packaging Technology Design and Data Analysis | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749>) | - | 01 Dec 2026 | 01 Dec 2026 |
-| ↳ | 🆕 Intern - Advanced Packaging Technology Development Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745>) | - | 01 Dec 2026 | 01 Dec 2026 |
+| ↳ | Intern - Advanced Packaging Technology Development Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Thales | IT Security Intern – Process Automation &amp; Analytics | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Micron | Intern - HIG HBM Product &amp; System Engineering, Media Health Manufacturing | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471>) | - | 30 Nov 2026 | 30 Nov 2026 |
 | ↳ | Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541>) | - | 30 Nov 2026 | 30 Nov 2026 |
@@ -500,7 +500,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -590,15 +590,15 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 2 |
+| workday:jci | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 2 |
+| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
-| workday:manulife | ⚠️ Incomplete — previous listings retained; 12 details unavailable | 2 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 3 |
+| workday:mastercard | Complete | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |
 | greenhouse:moloco | Complete | 0 |
@@ -617,7 +617,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:salesforce | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
@@ -625,7 +625,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
 | workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:thales | ⚠️ Incomplete — previous listings retained; 9 details unavailable | 4 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |
 | greenhouse:twilio | Complete | 0 |

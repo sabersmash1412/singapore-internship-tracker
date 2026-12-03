@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **279 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **03 Dec 2026, 18:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **03 Dec 2026, 18:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -497,10 +497,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 10 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 11 details unavailable | 4 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:micron | ⚠️ Incomplete — previous listings retained; 24 details unavailable | 14 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 4 |
@@ -510,7 +510,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:binance | Complete | 0 |
 | greenhouse:bitgo | Complete | 0 |
-| smartrecruiters:BoschGroup | ⚠️ Incomplete — previous listings retained | 0 |
+| smartrecruiters:BoschGroup | Complete | 0 |
 | ashby:cantina | Complete | 0 |
 | smartrecruiters:CarousellGroup | Complete | 1 |
 | ashby:clickhouse | Complete | 0 |
@@ -553,7 +553,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
@@ -595,7 +595,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
@@ -617,15 +617,15 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:salesforce | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:spgi | Complete | 0 |
+| workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sanofi | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | Complete | 0 |
+| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |

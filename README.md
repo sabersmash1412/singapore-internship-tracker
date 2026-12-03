@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **282 current or undated listings · 9 older advertised periods · 41 employers with roles**
 
-Last collection: **04 Dec 2026, 06:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **04 Dec 2026, 07:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -502,7 +502,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -592,11 +592,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:jci | ⚠️ Incomplete — previous listings retained; 7 details unavailable | 2 |
+| workday:kla | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 2 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
@@ -607,7 +607,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |

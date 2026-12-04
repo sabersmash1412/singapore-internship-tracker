@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **285 current or undated listings · 9 older advertised periods · 41 employers with roles**
 
-Last collection: **04 Dec 2026, 09:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **04 Dec 2026, 10:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -438,46 +438,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | Johnson Controls | Intern, Data Analyst | 20 Nov 2026 | - |
 | Bosch | Intern, Software Development | 20 Nov 2026 | - |
 | ↳ | Intern, Data Analyst | 20 Nov 2026 | - |
-| UOB | Equity Derivatives Trading Intern (Jan - June 2027) | 20 Nov 2026 | - |
-| Thales | Software Engineer Intern (Python) | 20 Nov 2026 | - |
-| ↳ | HR Automation Intern (Jan 2027 intake) | 20 Nov 2026 | - |
-| Razer | Software Engineer Intern | 20 Nov 2026 | - |
-| ↳ | Software Cloud Intern | 20 Nov 2026 | - |
-| ↳ | Product Developer Intern | 20 Nov 2026 | - |
-| ↳ | Generative AI Intern | 20 Nov 2026 | - |
-| ↳ | Computer Vision Intern | 20 Nov 2026 | - |
-| ↳ | Applied AI Intern (Voice) | 20 Nov 2026 | - |
-| Micron | Intern- Silicon Design Validation Engineer | 20 Nov 2026 | - |
-| ↳ | Intern- Silicon Design Validation Engineer | 20 Nov 2026 | - |
-| ↳ | Intern- PIE RAM (Agentic AI) | 20 Nov 2026 | - |
-| ↳ | Intern - MSB Automation Engineer | 20 Nov 2026 | - |
-| ↳ | Intern - HVM PEE Photo (AI) | 20 Nov 2026 | - |
-| ↳ | Intern - HIG HBM Product Engineering (Advance Data Analytics) | 20 Nov 2026 | - |
-| ↳ | Intern - Facilities Sustainability AI | 20 Nov 2026 | - |
-| Marvell | Test Solutions Engineering Intern - Bachelor's Degree | 20 Nov 2026 | - |
-| ↳ | Supply Chain Technology &amp; Analytics Intern - Bachelor's Degree | 20 Nov 2026 | - |
-| ↳ | Hardware Validation Intern - Bachelor's/Master's Degree | 20 Nov 2026 | - |
-| ↳ | Hardware Design Intern - Bachelor's/Master's Degree | 20 Nov 2026 | - |
-| ↳ | AI Solutions Engineer Intern - Bachelor's/Master's Degree | 20 Nov 2026 | - |
-| Johnson Controls | Intern, Data Analyst | 20 Nov 2026 | - |
-| HP | College Intern - New Product Introduction Engineering (NPI IT Control Systems) | 20 Nov 2026 | - |
-| ↳ | College Intern - Agentic AI Engineering | 20 Nov 2026 | - |
-| Applied Materials | College Intern (Hardware) | 20 Nov 2026 | - |
-| QCP | Intern, Trading - ALM (Jan - Jun 2027) | 20 Nov 2026 | - |
-| Temasek | Quantitative Research Intern, Quantitative Strategy (Jan - Jun 2027) | 20 Nov 2026 | - |
-| ↳ | Cybersecurity Intern, Cybersecurity (Jan - Jun 2027) | 20 Nov 2026 | - |
-| Grab | Intern, Software Engineer | 20 Nov 2026 | - |
-| ↳ | Intern, Strategy &amp; Analytics, Transport | 20 Nov 2026 | - |
-| Shopee | Product Management Intern - Enterprise Collaboration and AI | 20 Nov 2026 | - |
-| Sea | System Automation &amp; Assurance (6 months) | 20 Nov 2026 | - |
-| ↳ | System Automation &amp; Assurance Intern (6 months) | 20 Nov 2026 | - |
-| TikTok | Business Analytics &amp; Strategy Project Intern (GBS) - 2026 Start | 20 Nov 2026 | - |
-| ↳ | Business Data Analyst Project Intern (GBS) - 2026 Start | 20 Nov 2026 | - |
-| ↳ | Backend Software Engineer Project Intern (Trust &amp; Safety) - 2026 Start | 20 Nov 2026 | - |
-| ↳ | Data Analyst Intern (TikTok Shop) - 2027 Start | 20 Nov 2026 | - |
-| ↳ | AI Product Manager Project Intern (TikTok LIVE-Platform)- 2026 Start | 20 Nov 2026 | - |
-| ↳ | Governance Track LLM Product Intern（TikTok Platform Safety）- 2027 Start | 20 Nov 2026 | - |
-| ↳ | Content Design Operations &amp; Systems Intern (TikTok-Design)-2027 Start | 20 Nov 2026 | - |
 
 </details>
 
@@ -554,7 +514,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
@@ -618,8 +578,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:salesforce | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:spgi | Complete | 0 |
+| workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |

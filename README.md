@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**285 current or undated listings · 9 older advertised periods · 41 employers with roles**
+**284 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **06 Dec 2026, 04:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **06 Dec 2026, 04:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -38,7 +38,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Intern - Probe Automation | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Probe-Automation_JR118502>) | - | 27 Nov 2026 | 27 Nov 2026 |
 | KLA | Electrical AI Robotic Engineer (Internship) | [Apply](<https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499>) | - | 26 Nov 2026 | 26 Nov 2026 |
 | ↳ | AI/ML Engineer (Internship) | [Apply](<https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698>) | - | 26 Nov 2026 | 26 Nov 2026 |
-| UOB | GenAI and Data Analytics Intern (Jan - Dec 2027) | [Apply](<https://uobgroup.wd3.myworkdayjobs.com/UOBExternal/job/Central-Region-City-Area/GenAI-and-Data-Analytics-Intern--Jan---Dec-2027-_JR102292>) | Jan - Dec 2027 | 26 Nov 2026 | 26 Nov 2026 |
 | TikTok | Backend Software Engineer - Intern (TikTok Privacy and Security) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7711598958485408053>) | 2027 Start | - | 26 Nov 2026 |
 | Manulife | Summer Internship - Distribution Insights &amp; Analytics Intern | [Apply](<https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Singapore/Summer-Internship---Distribution-Insights---Analytics-Intern_JR26111293>) | - | 26 Nov 2026 | 26 Nov 2026 |
 | ↳ | Summer Internship - Distribution Lead Generation &amp; Analytics Intern | [Apply](<https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Singapore/Summer-Internship---Distribution-Lead-Generation---Analytics-Intern_JR26111294>) | - | 26 Nov 2026 | 26 Nov 2026 |
@@ -332,6 +331,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| UOB | GenAI and Data Analytics Intern (Jan - Dec 2027) | 06 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - IP Program Management &amp; QA | 06 Dec 2026 | - |
 | ↳ | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | 06 Dec 2026 | - |
 | ↳ | 2H University Intern - Process Integration | 06 Dec 2026 | - |
@@ -456,12 +456,12 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 10 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 10 details unavailable | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 4 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 5 |
@@ -566,7 +566,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 4 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |

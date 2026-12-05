@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **288 current or undated listings · 9 older advertised periods · 41 employers with roles**
 
-Last collection: **05 Dec 2026, 15:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **05 Dec 2026, 16:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -23,7 +23,7 @@ These roles remain listed in employer sources; confirm application availability 
 | Micron | 🆕 Intern - Process Integration Engineering (Yield) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Process-Integration-Engineering--Yield-_JR118829>) | - | - | 04 Dec 2026 |
 | Apple | 🆕 2027 Apple Internship - Information Systems and Technology (Security) | [Apply](<https://jobs.apple.com/en-us/details/200697663-3278/2027-apple-internship-information-systems-and-technology-security>) | Feb - Aug 2027 | 04 Dec 2026 | 04 Dec 2026 |
 | Thales | 🆕 Cloud Security Engineer Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore-Suntec-2-Temasek-Blv/Cloud-Security-Engineer-Intern_R0349179>) | - | 03 Dec 2026 | 04 Dec 2026 |
-| TikTok | 🆕 AI Data Labeling Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7714959547191314741>) | 2027 Start | - | 03 Dec 2026 |
+| TikTok | AI Data Labeling Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7714959547191314741>) | 2027 Start | - | 03 Dec 2026 |
 | Sea | System Automation &amp; Assurance Internship (6 months) | [Apply](<https://career.sea.com/position/J02218538>) | - | - | 01 Dec 2026 |
 | Micron | Intern - HIG-HBM Product System Engineering | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | ↳ | Intern - Advanced Packaging Technology Design and Data Analysis | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749>) | - | 01 Dec 2026 | 01 Dec 2026 |
@@ -470,7 +470,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:binance | Complete | 0 |
 | greenhouse:bitgo | Complete | 0 |
-| smartrecruiters:BoschGroup | Complete | 0 |
+| smartrecruiters:BoschGroup | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:cantina | Complete | 0 |
 | smartrecruiters:CarousellGroup | Complete | 1 |
 | ashby:clickhouse | Complete | 0 |

@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **285 current or undated listings · 9 older advertised periods · 41 employers with roles**
 
-Last collection: **06 Dec 2026, 02:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **06 Dec 2026, 03:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -458,7 +458,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:ocbc | Complete | 10 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 16 details unavailable | 3 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |

@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **281 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **06 Dec 2026, 12:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **06 Dec 2026, 13:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,7 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
-| Micron | 🆕 Intern - Process Integration Engineering (Yield) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Process-Integration-Engineering--Yield-_JR118829>) | - | 04 Dec 2026 | 04 Dec 2026 |
+| Micron | Intern - Process Integration Engineering (Yield) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Process-Integration-Engineering--Yield-_JR118829>) | - | 04 Dec 2026 | 04 Dec 2026 |
 | Apple | 2027 Apple Internship - Information Systems and Technology (Security) | [Apply](<https://jobs.apple.com/en-us/details/200697663-3278/2027-apple-internship-information-systems-and-technology-security>) | Feb - Aug 2027 | 04 Dec 2026 | 04 Dec 2026 |
 | Thales | Cloud Security Engineer Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore-Suntec-2-Temasek-Blv/Cloud-Security-Engineer-Intern_R0349179>) | - | 03 Dec 2026 | 04 Dec 2026 |
 | TikTok | AI Data Labeling Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7714959547191314741>) | 2027 Start | - | 03 Dec 2026 |
@@ -456,8 +456,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 10 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained; 11 details unavailable | 4 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 8 details unavailable | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
@@ -518,7 +518,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:broadcom | Complete | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |

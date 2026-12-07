@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**284 current or undated listings · 9 older advertised periods · 41 employers with roles**
+**282 current or undated listings · 9 older advertised periods · 41 employers with roles**
 
-Last collection: **07 Dec 2026, 18:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **07 Dec 2026, 19:05 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -110,6 +110,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ByteDance | Fullstack Engineer - Intern (Global Payment) - 2027 Start | [Apply](<https://joinbytedance.com/search/7699086930365729029>) | 2027 Start | - | 23 Oct 2026 |
 | Shopee | Data Analyst Intern - Regional Marketing Analytics, Regional Brand &amp; Growth Marketing | [Apply](<https://careers.shopee.sg/job-detail/J02204611/1>) | - | - | 23 Oct 2026 |
 | ↳ | Strategy and Analytics Intern - Regional CRM, Regional Brand &amp; Growth Marketing | [Apply](<https://careers.shopee.sg/job-detail/J02204517/1>) | - | - | 23 Oct 2026 |
+| GlobalFoundries | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Science-Park/Technology-Development-Engineer-Intern--Silicon-Photonics---Jan-Jun-2027-_JR-2604278>) | Jan-Jun 2027 | 23 Oct 2026 | 23 Oct 2026 |
 | TikTok | Frontend Software Engineer - Intern (TikTok Global LIVE) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7699479125563738373>) | 2027 Start | - | 22 Oct 2026 |
 | Shopee | Data Analyst Applied AI Intern, Buyer &amp; Marketing - Business Intelligence | [Apply](<https://careers.shopee.sg/job-detail/J02204129/1>) | - | - | 22 Oct 2026 |
 | ↳ | Data Analyst Intern - Product Analysis, Regional Operations (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02203819/1>) | Spring 2027 | - | 22 Oct 2026 |
@@ -172,10 +173,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Intern - F10 CVD PEE | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---F10-CVD-PEE_JR97726>) | - | 03 Aug 2026 | 24 Sep 2026 |
 | Apple | Information Security Internship Program (FY27 Summer Intake) | [Apply](<https://jobs.apple.com/en-us/details/200684585-3278/information-security-internship-program-fy27-summer-intake>) | - | 18 Sep 2026 | 24 Sep 2026 |
 | ↳ | 2027 Apple Internship - Information Systems and Technology | [Apply](<https://jobs.apple.com/en-us/details/200675982-3278/2027-apple-internship-information-systems-and-technology>) | - | 04 Nov 2026 | 24 Sep 2026 |
-| GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern--AI-Driven-Process-Intern--Advanced-Process-Control-_JR-2502691>) | June 2026 Start | 12 Jan 2026 | 24 Sep 2026 |
-| ↳ | 2H University Intern - PVD Equipment | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---PVD-Equipment_JR-2502749>) | June 2026 Start | 14 Jan 2026 | 24 Sep 2026 |
-| ↳ | 2H University Intern - IP Program Management &amp; QA | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---IP-Program-Management---QA_JR-2502782>) | June 2026 Start | 14 Jan 2026 | 24 Sep 2026 |
-| ↳ | 2H University Intern - FR CMOS Device Engineering | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/Intern---FR-CMOS_JR-2503753>) | - | 15 Jan 2026 | 24 Sep 2026 |
+| GlobalFoundries | 2H University Intern - FR CMOS Device Engineering | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/Intern---FR-CMOS_JR-2503753>) | - | 15 Jan 2026 | 24 Sep 2026 |
 | Applied Materials | College Intern - Process Integration | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern---Process-Integration_R2626676>) | - | 31 Aug 2026 | 24 Sep 2026 |
 | ↳ | College Intern - Process &amp; hardware development in PVD Al chambers for N3,N5 and more advanced nodes. | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern---Process---hardware-development-in-PVD-Al-chambers-for-N3-N5-and-more-advanced-nodes_R2626935>) | - | 07 Sep 2026 | 24 Sep 2026 |
 | ByteDance | Site Reliability Engineer Intern (Video and Edge, CDN Platform) - 2027 Start | [Apply](<https://joinbytedance.com/search/7665225726098098485>) | 2027 Start | - | 24 Sep 2026 |
@@ -331,14 +329,16 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
-| GlobalFoundries | 2H University Intern - Process Integration | 07 Dec 2026 | - |
+| GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | 07 Dec 2026 | - |
+| ↳ | 2H University Intern - PVD Equipment | 07 Dec 2026 | - |
+| ↳ | 2H University Intern - IP Program Management &amp; QA | 07 Dec 2026 | - |
+| ↳ | 2H University Intern - Process Integration | 07 Dec 2026 | - |
 | ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 07 Dec 2026 | - |
 | Temasek | AI &amp; Analytics Intern, Financial Management (Jan - Jun 2027) | 07 Dec 2026 | - |
 | AMD | 2027 Term 2 Internship – Wafer Sort/Final Test Thermal Mechanical hardware development Engineer | 07 Dec 2026 | - |
 | ↳ | 2027 Term 2 Internship – Developing AI &amp; Data Science Solutions to Accelerate AMD's Product Development | 07 Dec 2026 | - |
 | ↳ | 2027 Term 1 Internship – Advanced Packaging Optical Characterization Intern | 07 Dec 2026 | - |
-| GlobalFoundries | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 06 Dec 2026 | - |
-| ↳ | 2H University Intern - Process Integration | 06 Dec 2026 | - |
+| GlobalFoundries | 2H University Intern - Process Integration | 06 Dec 2026 | - |
 | ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 06 Dec 2026 | - |
 | UOB | GenAI and Data Analytics Intern (Jan - Dec 2027) | 06 Dec 2026 | - |
 | ByteDance | Network Engineer Intern (Network Infrastructure) - 2027 Start | 03 Dec 2026 | - |
@@ -434,7 +434,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | Bosch | Intern, AIot Software Developer | 24 Nov 2026 | - |
 | Marvell | Business Planning System Analyst Intern - Bachelor's Degree | 24 Nov 2026 | - |
 | Applied Materials | Technology Development Engineer – Hybrid Bonding &amp; Advanced Packaging (Internship) | 23 Nov 2026 | - |
-| AMD | 2027 Term 1 Internship – IC Design Exploration Intern | 23 Nov 2026 | - |
 
 </details>
 
@@ -453,13 +452,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | sea:sea | Complete | 8 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:ocbc | ⚠️ Incomplete — previous listings retained | 2 |
+| workday:ocbc | Complete | 10 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 8 details unavailable | 4 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 19 details unavailable | 2 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 5 |
@@ -517,7 +516,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -544,13 +543,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
 | workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained | 4 |
+| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
-| workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:illumina | Complete | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:kla | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 2 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |

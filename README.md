@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **287 current or undated listings · 9 older advertised periods · 39 employers with roles**
 
-Last collection: **09 Dec 2026, 02:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **09 Dec 2026, 02:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 

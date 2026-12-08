@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **287 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **08 Dec 2026, 15:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **08 Dec 2026, 15:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -438,7 +438,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | NLB National Library Board | Video Analytics Intern, Properties &amp; Facilities Management | 25 Nov 2026 | - |
 | Carousell Group | Product Design Intern (Design Systems &amp; AI Workflows)\_Jan 2027 | 24 Nov 2026 | - |
 | Bosch | Intern, AIot Software Developer | 24 Nov 2026 | - |
-| Marvell | Business Planning System Analyst Intern - Bachelor's Degree | 24 Nov 2026 | - |
 
 </details>
 
@@ -547,7 +546,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |

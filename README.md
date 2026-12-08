@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **287 current or undated listings · 9 older advertised periods · 39 employers with roles**
 
-Last collection: **09 Dec 2026, 00:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **09 Dec 2026, 00:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -513,15 +513,15 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | Complete | 0 |
+| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
-| workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:citi | Complete | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
 | greenhouse:cockroachlabs | Complete | 0 |
 | lever:coins | Complete | 0 |
@@ -580,13 +580,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:sanofi | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 0 |
+| workday:sanofi | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sonyglobal | Complete | 0 |
+| workday:thales | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 5 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |
 | greenhouse:twilio | Complete | 0 |

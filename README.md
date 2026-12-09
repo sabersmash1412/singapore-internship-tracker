@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**290 current or undated listings · 9 older advertised periods · 39 employers with roles**
+**289 current or undated listings · 9 older advertised periods · 38 employers with roles**
 
-Last collection: **09 Dec 2026, 17:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **09 Dec 2026, 17:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -81,7 +81,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Backend Engineer Intern, Data Infrastructure - Big Data Platform (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02212745/1>) | Spring 2027 | - | 20 Nov 2026 |
 | ShopBack | IT Support Intern | [Apply](<https://jobs.lever.co/shopback-2/788b92bc-804a-4c4f-9448-203064c0448b>) | - | - | 20 Nov 2026 |
 | Sea | Security Operations Intern (6 months) | [Apply](<https://career.sea.com/position/J02211894>) | - | - | 20 Nov 2026 |
-| Salesforce | Summer 2027 Intern - AI Research | [Apply](<https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2>) | Summer 2027 | 19 Nov 2026 | 20 Nov 2026 |
 | PayPal | Software Engineer Intern - Backend | [Apply](<https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931>) | - | 18 Nov 2026 | 20 Nov 2026 |
 | ↳ | Full Stack Software Engineer Intern | [Apply](<https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930>) | - | 18 Nov 2026 | 20 Nov 2026 |
 | ↳ | Cybersecurity Risk Intern | [Apply](<https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933>) | - | 07 Dec 2026 | 20 Nov 2026 |
@@ -337,6 +336,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Salesforce | Summer 2027 Intern - AI Research | 09 Dec 2026 | - |
 | DBS | 2027 DBS Internship (Technology and AI &amp; Data Science) | 09 Dec 2026 | - |
 | Coinbase | Software Engineer Intern | 09 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - PVD Equipment | 09 Dec 2026 | - |
@@ -449,14 +449,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | shopee:shopee | Complete | 34 |
 | sea:sea | Complete | 8 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:dbs | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
+| workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 10 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 1 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 5 |
@@ -504,19 +504,19 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:verkada | Complete | 0 |
 | smartrecruiters:WesternDigital | Complete | 0 |
 | smartrecruiters:Wise | Complete | 0 |
-| smartrecruiters:AccorHotel | ⚠️ Incomplete — previous listings retained | 0 |
+| smartrecruiters:AccorHotel | Complete | 0 |
 | workday:aia | Complete | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
 | workday:analogdevices | Complete | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
-| workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:citi | Complete | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
 | greenhouse:cockroachlabs | Complete | 0 |
 | lever:coins | Complete | 0 |
@@ -540,10 +540,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
+| workday:hp | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 3 |
 | workable:iglooinsure | Complete | 0 |
-| workday:illumina | Complete | 0 |
+| workday:illumina | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
@@ -572,7 +572,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 0 |
-| workday:spgi | Complete | 0 |
+| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |

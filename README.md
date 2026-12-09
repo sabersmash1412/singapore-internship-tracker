@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **289 current or undated listings · 9 older advertised periods · 38 employers with roles**
 
-Last collection: **09 Dec 2026, 23:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **10 Dec 2026, 00:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -508,7 +508,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
@@ -540,7 +540,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained; 5 details unavailable | 4 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
@@ -552,7 +552,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
-| workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:manulife | ⚠️ Incomplete — previous listings retained; 10 details unavailable | 2 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
@@ -567,7 +567,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workable:porsche-asia-pacific | Complete | 1 |
 | workable:qcp-group | Complete | 1 |
 | greenhouse:qualtrics | Complete | 0 |
-| workday:razer | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:razer | ⚠️ Incomplete — previous listings retained; 10 details unavailable | 7 |
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
@@ -589,7 +589,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:xendit | Complete | 0 |
 | workable:youtrip | Complete | 1 |
 | greenhouse:zscaler | Complete | 0 |
-| successfactors:singtel | Complete | 4 |
+| successfactors:singtel | ⚠️ Incomplete — previous listings retained | 0 |
 | successfactors:stengg | ⚠️ Incomplete — previous listings retained | 0 |
 | successfactors:temasek | Complete | 3 |
 

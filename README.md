@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **289 current or undated listings · 9 older advertised periods · 38 employers with roles**
 
-Last collection: **10 Dec 2026, 00:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **10 Dec 2026, 01:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -24,9 +24,9 @@ These roles remain listed in employer sources; confirm application availability 
 | Micron | 🆕 Intern- Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293>) | - | 09 Dec 2026 | 09 Dec 2026 |
 | ↳ | 🆕 Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | - | 09 Dec 2026 |
 | Thales | 🆕 Quantum Optimisation Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Quantum-Optimisation-Intern_R0348405>) | - | 08 Dec 2026 | 08 Dec 2026 |
-| Micron | 🆕 Intern - Manufacturing Chemical Vapor Deposition (CVD)Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Chemical-Vapor-Deposition--CVD-Technician_JR118751>) | - | 07 Dec 2026 | 08 Dec 2026 |
-| ↳ | 🆕 Intern - CETL HBM System/Product Engineer | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538>) | - | 07 Dec 2026 | 08 Dec 2026 |
-| ↳ | 🆕 Intern - Advanced NAND Technology (ANT) Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Advanced-NAND-Technology--ANT--Process-Integration_JR119283>) | - | 07 Dec 2026 | 08 Dec 2026 |
+| Micron | Intern - Manufacturing Chemical Vapor Deposition (CVD)Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Chemical-Vapor-Deposition--CVD-Technician_JR118751>) | - | 07 Dec 2026 | 08 Dec 2026 |
+| ↳ | Intern - CETL HBM System/Product Engineer | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538>) | - | 07 Dec 2026 | 08 Dec 2026 |
+| ↳ | Intern - Advanced NAND Technology (ANT) Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Advanced-NAND-Technology--ANT--Process-Integration_JR119283>) | - | 07 Dec 2026 | 08 Dec 2026 |
 | Razer | Software Testing Intern (Automation) | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180>) | - | 07 Dec 2026 | 07 Dec 2026 |
 | ↳ | IT Support Intern | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Support-Intern_JR2026008144>) | - | 07 Dec 2026 | 07 Dec 2026 |
 | Micron | Intern - Digital Automation and Solutions Team | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team_JR118996>) | - | 07 Dec 2026 | 07 Dec 2026 |
@@ -508,12 +508,12 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | Complete | 0 |
+| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
@@ -541,7 +541,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
 | workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 3 |
+| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
@@ -553,7 +553,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained; 5 details unavailable | 2 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |

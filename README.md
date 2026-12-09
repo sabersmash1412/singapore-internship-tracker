@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **290 current or undated listings · 9 older advertised periods · 39 employers with roles**
 
-Last collection: **09 Dec 2026, 15:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **09 Dec 2026, 16:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -28,7 +28,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | 🆕 Intern - Advanced NAND Technology (ANT) Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Advanced-NAND-Technology--ANT--Process-Integration_JR119283>) | - | 07 Dec 2026 | 08 Dec 2026 |
 | Razer | 🆕 Software Testing Intern (Automation) | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180>) | - | 07 Dec 2026 | 07 Dec 2026 |
 | ↳ | 🆕 IT Support Intern | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Support-Intern_JR2026008144>) | - | 07 Dec 2026 | 07 Dec 2026 |
-| Micron | 🆕 Intern - Digital Automation and Solutions Team | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team_JR118996>) | - | 07 Dec 2026 | 07 Dec 2026 |
+| Micron | Intern - Digital Automation and Solutions Team | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team_JR118996>) | - | 07 Dec 2026 | 07 Dec 2026 |
 | ↳ | Intern - Process Integration Engineering (Yield) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Process-Integration-Engineering--Yield-_JR118829>) | - | 04 Dec 2026 | 04 Dec 2026 |
 | Apple | 2027 Apple Internship - Information Systems and Technology (Security) | [Apply](<https://jobs.apple.com/en-us/details/200697663-3278/2027-apple-internship-information-systems-and-technology-security>) | Feb - Aug 2027 | 04 Dec 2026 | 04 Dec 2026 |
 | Thales | Cloud Security Engineer Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore-Suntec-2-Temasek-Blv/Cloud-Security-Engineer-Intern_R0349179>) | - | 03 Dec 2026 | 04 Dec 2026 |
@@ -432,7 +432,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | TikTok | AI Data Project Management - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | 26 Nov 2026 | - |
 | ShopBack | Site Reliability Engineer Intern | 26 Nov 2026 | - |
 | Razer | Data Science Intern | 25 Nov 2026 | - |
-| AMD | 2027 Term 1 Internship – Developing AI &amp; Data Science Solutions to Accelerate AMD's Product Development | 25 Nov 2026 | - |
 
 </details>
 
@@ -457,7 +456,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | Complete | 0 |
+| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 5 |
@@ -526,7 +525,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:deepgram | Complete | 0 |
 | smartrecruiters:DeliveryHero | Complete | 0 |
 | workday:disney | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:dyson | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:dyson | Complete | 0 |
 | smartrecruiters:EgisGroup | Complete | 0 |
 | workable:epos | Complete | 0 |
 | smartrecruiters:Eurofins | Complete | 0 |
@@ -541,17 +540,17 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained | 4 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
-| workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:illumina | Complete | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | Complete | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
@@ -573,7 +572,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:spgi | Complete | 0 |
 | workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |

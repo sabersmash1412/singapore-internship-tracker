@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **291 current or undated listings · 9 older advertised periods · 40 employers with roles**
 
-Last collection: **09 Dec 2026, 11:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **09 Dec 2026, 12:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -434,10 +434,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | Razer | Data Science Intern | 25 Nov 2026 | - |
 | AMD | 2027 Term 1 Internship – Developing AI &amp; Data Science Solutions to Accelerate AMD's Product Development | 25 Nov 2026 | - |
 | ↳ | 2027 Term 1 Internship – AI-Driven BOM Generation &amp; Management | 25 Nov 2026 | - |
-| TikTok | Business Analytics &amp; Strategy Project Intern (GBS) - 2026 Start | 25 Nov 2026 | - |
-| ↳ | Data Analyst Project Intern (Partnership/Vendor Management) - 2026 Start | 25 Nov 2026 | - |
-| Airwallex | Software Engineer Intern (Summer 2027) | 25 Nov 2026 | - |
-| ↳ | Software Engineer Intern (Jan to Jun 2027) | 25 Nov 2026 | - |
 
 </details>
 
@@ -457,7 +453,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 10 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 9 details unavailable | 0 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
@@ -476,7 +472,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:CarousellGroup | Complete | 1 |
 | ashby:clickhouse | Complete | 0 |
 | ashby:cohere | Complete | 0 |
-| greenhouse:coinbase | Complete | 1 |
+| greenhouse:coinbase | Complete | 0 |
 | smartrecruiters:Continental | Complete | 0 |
 | lever:crypto | Complete | 0 |
 | greenhouse:databricks | Complete | 0 |
@@ -514,10 +510,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |

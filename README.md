@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**289 current or undated listings · 9 older advertised periods · 38 employers with roles**
+**285 current or undated listings · 9 older advertised periods · 38 employers with roles**
 
-Last collection: **10 Dec 2026, 10:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **10 Dec 2026, 10:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -90,7 +90,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Intern - Firmware and Product Test Engineer | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117288>) | - | 19 Nov 2026 | 20 Nov 2026 |
 | ↳ | Intern - CVD/ALD Advanced Process Development | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---CVD-ALD-Advanced-Process-Development_JR115496>) | - | 05 Nov 2026 | 20 Nov 2026 |
 | ↳ | Intern - AI Product Management | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---AI-Product-Management_JR112782>) | - | 13 Nov 2026 | 20 Nov 2026 |
-| OCBC | Internship: Group Risk Management, Group Non-Financial Risk Management, ORM Central Programme &amp; Systems Management \[Dec26 to May27\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Risk-Management--Group-Non-Financial-Risk-Management--ORM-Central-Programme---Systems-Management--Dec26-to-May27-_JR00012382>) | - | 05 Nov 2026 | 05 Nov 2026 |
 | Singtel | Mechanical Engineer Intern (Data Centre) | [Apply](<https://groupcareers.singtel.com/job/Mechanical-Engineer-Intern-%28Data-Centre%29-Nxer/1369792666/>) | - | 01 Dec 2026 | 03 Nov 2026 |
 | ↳ | AI Product Manager &amp; Builder Intern | [Apply](<https://groupcareers.singtel.com/job/AI-Product-Manager-&-Builder-Intern-Sing/1369793766/>) | - | 01 Dec 2026 | 02 Nov 2026 |
 | ↳ | AI Product Enablement and Operations Intern | [Apply](<https://groupcareers.singtel.com/job/AI-Product-Enablement-and-Operations-Intern-Sing/1369793866/>) | - | 01 Dec 2026 | 02 Nov 2026 |
@@ -197,10 +196,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Algorithm Engineer Intern (Global Live - Strategy) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7663388217185470773>) | 2027 Start | - | 24 Sep 2026 |
 | ByteDance | Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start (PhD) | [Apply](<https://joinbytedance.com/search/7686118292033079557>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Algorithm Engineer Intern (Global Payment) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668263351736289541>) | 2027 Start | - | 24 Sep 2026 |
-| OCBC | Internship: Group Risk Management, Group Risk Portfolio Management, Provision &amp; Capital Analytics \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Risk-Management--Group-Risk-Portfolio-Management--Provision---Capital-Analytics--Jan-to-May-2027-_JR00010979-1>) | Jan to May 2027 | 14 Sep 2026 | 24 Sep 2026 |
-| ↳ | Internship: Group Risk Management, Group Market Risk Management, Analytics \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Risk-Management--Group-Market-Risk-Management--Analytics--Jan-to-May-2027-_JR00010966>) | Jan to May 2027 | 14 Sep 2026 | 24 Sep 2026 |
-| ↳ | Internship: Group Risk Management, Group Data Management Office, Data Management and Data Analytics \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Risk-Management--Group-Data-Management-Office--Data-Management-and-Data-Analytics--Jan-to-May-2027-_JR00010959>) | Jan to May 2027 | 14 Sep 2026 | 24 Sep 2026 |
-| ↳ | Internship: Global Corporate Banking, Operations Support &amp; Systems, Operations Support &amp; Systems \[August - December 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Corporate-Banking--Operations-Support---Systems--Operations-Support---Systems--August---December-2026-_JR00007395>) | August - December 2026 | 24 Apr 2026 | 24 Sep 2026 |
+| OCBC | Internship: Global Corporate Banking, Operations Support &amp; Systems, Operations Support &amp; Systems \[August - December 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Corporate-Banking--Operations-Support---Systems--Operations-Support---Systems--August---December-2026-_JR00007395>) | August - December 2026 | 24 Apr 2026 | 24 Sep 2026 |
 | ↳ | Internship: Global Corporate Banking, Operations Support &amp; Systems \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Corporate-Banking--Operations-Support---Systems--Jan-to-May-2027-_JR00010996>) | Jan to May 2027 | 14 Sep 2026 | 24 Sep 2026 |
 | ↳ | Internship: Global Commercial Banking, GWB Data Analytics \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Commercial-Banking--GWB-Data-Analytics--Jan-to-May-2027-_JR00011058>) | Jan to May 2027 | 16 Sep 2026 | 24 Sep 2026 |
 | TikTok | \[Mobile Software Engineer\] Intern (Global Live Revenue) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7672397362020862213>) | 2027 Start | - | 24 Sep 2026 |
@@ -336,6 +332,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| OCBC | Internship: Group Risk Management, Group Risk Portfolio Management, Provision &amp; Capital Analytics \[Jan to May 2027\] | 10 Dec 2026 | - |
+| ↳ | Internship: Group Risk Management, Group Non-Financial Risk Management, ORM Central Programme &amp; Systems Management \[Dec26 to May27\] | 10 Dec 2026 | - |
+| ↳ | Internship: Group Risk Management, Group Market Risk Management, Analytics \[Jan to May 2027\] | 10 Dec 2026 | - |
+| ↳ | Internship: Group Risk Management, Group Data Management Office, Data Management and Data Analytics \[Jan to May 2027\] | 10 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - IP Program Management &amp; QA | 09 Dec 2026 | - |
 | ShopBack | Software Engineer Intern (H1 2027) | 09 Dec 2026 | - |
 | GlobalFoundries | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 09 Dec 2026 | - |
@@ -452,7 +452,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 12 details unavailable | 4 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
@@ -540,8 +540,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained | 4 |
+| workday:hp | ⚠️ Incomplete — previous listings retained; 5 details unavailable | 6 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |

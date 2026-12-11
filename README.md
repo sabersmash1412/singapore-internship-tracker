@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **291 current or undated listings · 8 older advertised periods · 41 employers with roles**
 
-Last collection: **11 Dec 2026, 17:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **11 Dec 2026, 17:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -236,6 +236,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667907101154429189>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | LLM Algorithm Research Scientist - Code AI intern (AI Innovation Center) - 2026 Soaring Star Talent Program | [Apply](<https://lifeattiktok.com/search/7594673408735349045>) | - | - | 24 Sep 2026 |
 | ↳ | Infrastructure Engineer Intern (TikTok Recommendation Architecture) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7667911662326761781>) | 2027 Start | - | 24 Sep 2026 |
+| ↳ | Fullstack Software Engineer - Intern (TikTok Social) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665627693737511173>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Frontend Software Engineer Intern (Global Live Transaction) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7664843924874004741>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Data Warehouse Engineer Intern (Data Platform, TikTok User Growth) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665271933388589317>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Data Warehouse Engineer Intern (Data Platform, TikTok PGC) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665187512814881029>) | 2027 Start | - | 24 Sep 2026 |
@@ -250,7 +251,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Big Data Engineer Intern (TikTok Recommendation Architecture) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667911073505085749>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Big Data Engineer Intern (TikTok Live Recommendation Architecture) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667917497487657269>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Big Data Engineer Intern (TikTok Global E-Commerce Recommendation &amp; Search Architecture) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667915492052437301>) | 2027 Start | - | 24 Sep 2026 |
-| ↳ | Backend Software Engineer Intern (Social) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665627693737511173>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Backend Software Engineer Intern (Global LIVE Transaction) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7664847124735068421>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Backend Software Engineer Intern (Global LIVE Service Arch) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7663383164115437877>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Backend Software Engineer Intern (Global LIVE Fund Safety) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7663396538815826229>) | 2027 Start | - | 24 Sep 2026 |
@@ -419,9 +419,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | QCP | Intern, Data Analytics (Jan - Jun 2027) | 27 Nov 2026 | - |
 | ↳ | Intern, Data (Jan - Jun 2027) | 27 Nov 2026 | - |
 | ↳ | Intern, AI (Jan - Jun 2027) | 27 Nov 2026 | - |
-| UOB | GenAI and Data Analytics Intern (Mar - July 2027) | 27 Nov 2026 | - |
-| ↳ | GenAI and Data Analytics Intern (Mar - July 2027) | 27 Nov 2026 | - |
-| ↳ | GenAI and Data Analytics Intern (Mar - July 2027) | 27 Nov 2026 | - |
 
 </details>
 
@@ -442,11 +439,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained; 15 details unavailable | 4 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 13 details unavailable | 4 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 18 details unavailable | 2 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -504,7 +501,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -535,7 +532,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
-| workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:jll | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
@@ -570,7 +567,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sonyglobal | Complete | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |

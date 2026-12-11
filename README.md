@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**288 current or undated listings · 9 older advertised periods · 41 employers with roles**
+**290 current or undated listings · 8 older advertised periods · 41 employers with roles**
 
-Last collection: **11 Dec 2026, 14:35 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **11 Dec 2026, 15:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| TikTok | 🆕 AI Data Operations Business Analyst - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7717924456813086981>) | 2027 Start | - | 11 Dec 2026 |
 | Continental | 🆕 Digital Transformation &amp; Analytics Intern | [Apply](<https://jobs.smartrecruiters.com/Continental/744000166582179>) | - | 11 Dec 2026 | 11 Dec 2026 |
 | AIA | 🆕 Business Process Automation &amp; Digital Transformation Intern, Tied Distribution Operations | [Apply](<https://aia.wd3.myworkdayjobs.com/External/job/Singapore-SG-AIA-Singapore/Business-Process-Automation---Digital-Transformation-Intern--Tied-Distribution-Operations_JR-72542>) | - | 11 Dec 2026 | 11 Dec 2026 |
 | Shopee | 🆕 Backend Engineer Intern, Marketplace Promotion (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222072/1>) | Spring 2027 | - | 11 Dec 2026 |
@@ -199,7 +200,8 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Algorithm Engineer Intern (Global Live - Strategy) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7663388217185470773>) | 2027 Start | - | 24 Sep 2026 |
 | ByteDance | Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start (PhD) | [Apply](<https://joinbytedance.com/search/7686118292033079557>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Algorithm Engineer Intern (Global Payment) - 2027 Start | [Apply](<https://joinbytedance.com/search/7668263351736289541>) | 2027 Start | - | 24 Sep 2026 |
-| OCBC | Internship: Global Corporate Banking, Operations Support &amp; Systems, Operations Support &amp; Systems \[August - December 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Corporate-Banking--Operations-Support---Systems--Operations-Support---Systems--August---December-2026-_JR00007395>) | August - December 2026 | 24 Apr 2026 | 24 Sep 2026 |
+| OCBC | Internship: Group Operations &amp; Technology, Group Engineering, Enterprise Data Management \[January to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January to May 2027 | 11 Dec 2026 | 24 Sep 2026 |
+| ↳ | Internship: Global Corporate Banking, Operations Support &amp; Systems, Operations Support &amp; Systems \[August - December 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Corporate-Banking--Operations-Support---Systems--Operations-Support---Systems--August---December-2026-_JR00007395>) | August - December 2026 | 24 Apr 2026 | 24 Sep 2026 |
 | ↳ | Internship: Global Corporate Banking, Operations Support &amp; Systems \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Corporate-Banking--Operations-Support---Systems--Jan-to-May-2027-_JR00010996>) | Jan to May 2027 | 14 Sep 2026 | 24 Sep 2026 |
 | ↳ | Internship: Global Commercial Banking, GWB Data Analytics \[Jan to May 2027\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Global-Commercial-Banking--GWB-Data-Analytics--Jan-to-May-2027-_JR00011058>) | Jan to May 2027 | 16 Sep 2026 | 24 Sep 2026 |
 | TikTok | \[Mobile Software Engineer\] Intern (Global Live Revenue) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7672397362020862213>) | 2027 Start | - | 24 Sep 2026 |
@@ -310,7 +312,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ShopBack | Data Analyst (Internship) (H1 2027) | [Apply](<https://jobs.lever.co/shopback-2/b216d68c-48b0-4fa5-8f1e-9e0375b993e1>) | H1 2027 | - | 21 Sep 2026 |
 
 <details>
-<summary>Older advertised periods — verify intake (9)</summary>
+<summary>Older advertised periods — verify intake (8)</summary>
 
 These roles remain listed by employers, but their advertised periods appear to have passed. They are retained here for reference and in the data downloads; this does not mean applications are closed.
 
@@ -320,8 +322,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | --- | --- | --- | --- | --- | --- |
 | Shopee | Business Intelligence (BI) Intern – Cross Border E-commerce (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02203104/1>) | Summer 2026 | - | 21 Oct 2026 |
 | ↳ | Data Analytics Intern - Brand Analytics, Regional Brand Partnerships (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02202299/1>) | Fall 2026 | - | 21 Oct 2026 |
-| OCBC | Internship: Group Operations &amp; Technology, Group Engineering, Enterprise Data Management \[January to May 2026\] | [Apply](<https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Internship--Group-Operations---Technology--Group-Engineering---Enterprise-Data-Management--January---May-2026-_JR00011133>) | January to May 2026 | 30 Nov 2026 | 24 Sep 2026 |
-| Shopee | Workflow Automation Intern - People Team (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02120446/1>) | Fall 2026 | - | 24 Sep 2026 |
+| ↳ | Workflow Automation Intern - People Team (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02120446/1>) | Fall 2026 | - | 24 Sep 2026 |
 | ↳ | Product Analyst Intern, Traffic &amp; Content - Business Intelligence AI Bot (Fall 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02126202/1>) | Fall 2026 | - | 24 Sep 2026 |
 | ↳ | Operations &amp; Data Analytics Intern, Regional SPX Express (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02114868/1>) | Summer 2026 | - | 24 Sep 2026 |
 | ↳ | Data Analyst Intern - Business Intelligence, Regional Logistics (Summer 2026) | [Apply](<https://careers.shopee.sg/job-detail/J02059847/1>) | Summer 2026 | - | 24 Sep 2026 |
@@ -440,7 +441,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 2 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 0 |
-| bytedance:tiktok | Complete | 96 |
+| bytedance:tiktok | Complete | 97 |
 | bytedance:bytedance | Complete | 29 |
 | shopee:shopee | Complete | 38 |
 | sea:sea | Complete | 8 |
@@ -448,7 +449,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 11 details unavailable | 4 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
@@ -521,7 +522,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:deepgram | Complete | 0 |
 | smartrecruiters:DeliveryHero | Complete | 0 |
 | workday:disney | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:dyson | Complete | 0 |
+| workday:dyson | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:EgisGroup | Complete | 0 |
 | workable:epos | Complete | 0 |
 | smartrecruiters:Eurofins | Complete | 0 |
@@ -537,13 +538,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
 | workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained; 7 details unavailable | 6 |
+| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 2 |
+| workday:jci | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 2 |
+| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |

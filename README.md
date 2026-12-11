@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **292 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **12 Dec 2026, 04:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **12 Dec 2026, 04:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,7 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
-| Micron | 🆕 Intern - NAND Product Engineering - Probe AI/ML | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401>) | - | - | 11 Dec 2026 |
+| Micron | 🆕 Intern - NAND Product Engineering - Probe AI/ML | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401>) | Jan to May 2027 | 11 Dec 2026 | 11 Dec 2026 |
 | Shopee | 🆕 Frontend Engineer Intern, Web FE Platform (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222193/1>) | Spring 2027 | - | 11 Dec 2026 |
 | TikTok | 🆕 AI Data Operations Business Analyst - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7717924456813086981>) | 2027 Start | - | 11 Dec 2026 |
 | Continental | 🆕 Digital Transformation &amp; Analytics Intern | [Apply](<https://jobs.smartrecruiters.com/Continental/744000166582179>) | - | 11 Dec 2026 | 11 Dec 2026 |
@@ -30,7 +30,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | 🆕 Backend Engineer Intern, Marketplace Buyer (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221710/1>) | Spring 2027 | - | 10 Dec 2026 |
 | ↳ | Security Engineer Intern - SOC Analyst (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221472/1>) | Spring 2027 | - | 09 Dec 2026 |
 | Micron | Intern- Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293>) | - | 09 Dec 2026 | 09 Dec 2026 |
-| ↳ | Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | - | 09 Dec 2026 |
+| ↳ | Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | 08 Dec 2026 | 09 Dec 2026 |
 | Thales | Quantum Optimisation Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Quantum-Optimisation-Intern_R0348405>) | - | 08 Dec 2026 | 08 Dec 2026 |
 | Micron | Intern - Manufacturing Chemical Vapor Deposition (CVD)Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Chemical-Vapor-Deposition--CVD-Technician_JR118751>) | - | 07 Dec 2026 | 08 Dec 2026 |
 | ↳ | Intern - CETL HBM System/Product Engineer | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538>) | - | 07 Dec 2026 | 08 Dec 2026 |
@@ -441,7 +441,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:micron | ⚠️ Incomplete — previous listings retained; 36 details unavailable | 24 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
@@ -499,7 +499,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:broadcom | Complete | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
@@ -526,13 +526,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained; 5 details unavailable | 4 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:jci | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 2 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
@@ -547,7 +547,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | Complete | 4 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |
@@ -566,7 +566,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sonyglobal | Complete | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |

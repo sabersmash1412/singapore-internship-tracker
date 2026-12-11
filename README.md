@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **291 current or undated listings · 8 older advertised periods · 41 employers with roles**
 
-Last collection: **11 Dec 2026, 16:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **11 Dec 2026, 17:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -422,9 +422,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | UOB | GenAI and Data Analytics Intern (Mar - July 2027) | 27 Nov 2026 | - |
 | ↳ | GenAI and Data Analytics Intern (Mar - July 2027) | 27 Nov 2026 | - |
 | ↳ | GenAI and Data Analytics Intern (Mar - July 2027) | 27 Nov 2026 | - |
-| NCS | \[Uni - Jan till Jun 2027\] Robotics and Physical AI Engineer Intern | 27 Nov 2026 | - |
-| ↳ | \[Uni - Jan till Jun 2027\] Software Engineer/ Business Analyst Intern | 27 Nov 2026 | - |
-| ↳ | \[Uni - Jan till Jun 2027\] Software Engineering Intern (Low Code) | 27 Nov 2026 | - |
 
 </details>
 
@@ -445,7 +442,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 15 details unavailable | 4 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
@@ -504,10 +501,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | Complete | 0 |
+| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -560,11 +557,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workable:porsche-asia-pacific | Complete | 1 |
 | workable:qcp-group | Complete | 1 |
 | greenhouse:qualtrics | Complete | 0 |
-| workday:razer | ⚠️ Incomplete — previous listings retained; 10 details unavailable | 7 |
+| workday:razer | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
-| workday:roche | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 0 |
+| workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
@@ -573,7 +570,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | Complete | 0 |
+| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |

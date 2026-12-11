@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**290 current or undated listings · 8 older advertised periods · 41 employers with roles**
+**289 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **11 Dec 2026, 19:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **11 Dec 2026, 19:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -27,7 +27,7 @@ These roles remain listed in employer sources; confirm application availability 
 | Shopee | 🆕 Backend Engineer Intern, Marketplace Promotion (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222072/1>) | Spring 2027 | - | 11 Dec 2026 |
 | ↳ | 🆕 Backend Engineer Intern, Marketplace Order Operations (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221691/1>) | Spring 2027 | - | 10 Dec 2026 |
 | ↳ | 🆕 Backend Engineer Intern, Marketplace Buyer (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221710/1>) | Spring 2027 | - | 10 Dec 2026 |
-| ↳ | 🆕 Security Engineer Intern - SOC Analyst (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221472/1>) | Spring 2027 | - | 09 Dec 2026 |
+| ↳ | Security Engineer Intern - SOC Analyst (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221472/1>) | Spring 2027 | - | 09 Dec 2026 |
 | Micron | Intern- Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293>) | - | 09 Dec 2026 | 09 Dec 2026 |
 | ↳ | Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | - | 09 Dec 2026 |
 | Thales | Quantum Optimisation Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Quantum-Optimisation-Intern_R0348405>) | - | 08 Dec 2026 | 08 Dec 2026 |
@@ -76,7 +76,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Manual Software Testing Intern | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Manual-Software-Testing-Intern_JR2026008126>) | - | 20 Nov 2026 | 20 Nov 2026 |
 | ↳ | Manual Software Testing Intern | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Manual-Software-Testing-Intern_JR2026008108>) | - | 20 Nov 2026 | 20 Nov 2026 |
 | ↳ | Product Marketing Intern (AI Wearables) | [Apply](<https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Product-Marketing-Intern--AI-Wearables-_JR2026008073>) | Jan 2027 - Jun 2027 | 20 Nov 2026 | 20 Nov 2026 |
-| UOB | AI Automation Intern (Dec to June 2027) | [Apply](<https://uobgroup.wd3.myworkdayjobs.com/UOBExternal/job/Central-Region-City-Area/AI-Automation-Intern--Dec-to-June-2027-_JR100964>) | Dec to June 2027 | 11 Nov 2026 | 20 Nov 2026 |
 | TikTok | Service Operations and AI Project Intern (TikTok Shop) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7657369607011387701>) | 2027 Start | - | 20 Nov 2026 |
 | ↳ | Search Security Strategy Project Intern (TikTok-Platform Responsibility-Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7704206873113069877>) | 2027 Start | - | 20 Nov 2026 |
 | ↳ | LLM / Dataset Operations Project Intern (TikTok Live) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7706052848276654341>) | 2027 Start | - | 20 Nov 2026 |
@@ -336,6 +335,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| UOB | AI Automation Intern (Dec to June 2027) | 11 Dec 2026 | - |
 | Temasek | Data &amp; Finance Intern, Finance (Governance &amp; Technology) - Jan - Jun 2027 | 11 Dec 2026 | - |
 | ↳ | Automation Intern, Financial Management (Jan - Jun 2027) | 11 Dec 2026 | - |
 | Apple | Information Security Internship Program (FY27 Summer Intake) | 11 Dec 2026 | - |
@@ -435,12 +435,12 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 9 details unavailable | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -488,16 +488,16 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:verkada | Complete | 0 |
 | smartrecruiters:WesternDigital | Complete | 0 |
 | smartrecruiters:Wise | Complete | 0 |
-| smartrecruiters:AccorHotel | ⚠️ Incomplete — previous listings retained | 0 |
+| smartrecruiters:AccorHotel | Complete | 0 |
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
 | workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | Complete | 0 |
+| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
@@ -525,9 +525,9 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
 | workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 6 |
+| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
-| workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:illumina | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
@@ -564,7 +564,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sonyglobal | Complete | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |

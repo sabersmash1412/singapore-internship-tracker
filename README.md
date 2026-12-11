@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **285 current or undated listings · 9 older advertised periods · 37 employers with roles**
 
-Last collection: **11 Dec 2026, 07:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **11 Dec 2026, 08:08 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -24,7 +24,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | 🆕 Backend Engineer Intern, Marketplace Buyer (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221710/1>) | Spring 2027 | - | 10 Dec 2026 |
 | ↳ | 🆕 Security Engineer Intern - SOC Analyst (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221472/1>) | Spring 2027 | - | 09 Dec 2026 |
 | Micron | 🆕 Intern- Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293>) | - | 09 Dec 2026 | 09 Dec 2026 |
-| ↳ | 🆕 Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | - | 09 Dec 2026 |
+| ↳ | Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | - | 09 Dec 2026 |
 | Thales | Quantum Optimisation Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Quantum-Optimisation-Intern_R0348405>) | - | 08 Dec 2026 | 08 Dec 2026 |
 | Micron | Intern - Manufacturing Chemical Vapor Deposition (CVD)Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Chemical-Vapor-Deposition--CVD-Technician_JR118751>) | - | 07 Dec 2026 | 08 Dec 2026 |
 | ↳ | Intern - CETL HBM System/Product Engineer | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538>) | - | 07 Dec 2026 | 08 Dec 2026 |
@@ -426,7 +426,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ↳ | \[Uni - Jan till Jun 2027\] AI Engineer Intern | 27 Nov 2026 | - |
 | ↳ | \[Uni – Jan till Jun 2027\] Agentic AI Intern | 27 Nov 2026 | - |
 | Temasek | Data Analytics/Science Intern, People Technology (Jan - Jun 2027) | 27 Nov 2026 | - |
-| Applied Materials | College Intern - Process development in PVD Ventura chambers for TSV application | 27 Nov 2026 | - |
 
 </details>
 
@@ -556,7 +555,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 4 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |
@@ -567,7 +566,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:spgi | Complete | 0 |
 | workday:salesforce | Complete | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |

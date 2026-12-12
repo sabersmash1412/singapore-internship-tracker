@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **292 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **12 Dec 2026, 15:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **12 Dec 2026, 16:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -26,8 +26,8 @@ These roles remain listed in employer sources; confirm application availability 
 | Continental | 🆕 Digital Transformation &amp; Analytics Intern | [Apply](<https://jobs.smartrecruiters.com/Continental/744000166582179>) | - | 11 Dec 2026 | 11 Dec 2026 |
 | AIA | 🆕 Business Process Automation &amp; Digital Transformation Intern, Tied Distribution Operations | [Apply](<https://aia.wd3.myworkdayjobs.com/External/job/Singapore-SG-AIA-Singapore/Business-Process-Automation---Digital-Transformation-Intern--Tied-Distribution-Operations_JR-72542>) | - | 11 Dec 2026 | 11 Dec 2026 |
 | Shopee | 🆕 Backend Engineer Intern, Marketplace Promotion (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222072/1>) | Spring 2027 | - | 11 Dec 2026 |
-| ↳ | 🆕 Backend Engineer Intern, Marketplace Order Operations (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221691/1>) | Spring 2027 | - | 10 Dec 2026 |
-| ↳ | 🆕 Backend Engineer Intern, Marketplace Buyer (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221710/1>) | Spring 2027 | - | 10 Dec 2026 |
+| ↳ | Backend Engineer Intern, Marketplace Order Operations (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221691/1>) | Spring 2027 | - | 10 Dec 2026 |
+| ↳ | Backend Engineer Intern, Marketplace Buyer (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221710/1>) | Spring 2027 | - | 10 Dec 2026 |
 | ↳ | Security Engineer Intern - SOC Analyst (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02221472/1>) | Spring 2027 | - | 09 Dec 2026 |
 | Micron | Intern- Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293>) | - | 09 Dec 2026 | 09 Dec 2026 |
 | ↳ | Intern – Information Technology | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071>) | - | 08 Dec 2026 | 09 Dec 2026 |

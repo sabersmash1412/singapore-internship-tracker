@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **292 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **13 Dec 2026, 14:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **13 Dec 2026, 15:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -22,7 +22,7 @@ These roles remain listed in employer sources; confirm application availability 
 | --- | --- | --- | --- | --- | --- |
 | Micron | 🆕 Intern - NAND Product Engineering - Probe AI/ML | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401>) | Jan to May 2027 | 11 Dec 2026 | 11 Dec 2026 |
 | Shopee | 🆕 Frontend Engineer Intern, Web FE Platform (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222193/1>) | Spring 2027 | - | 11 Dec 2026 |
-| TikTok | 🆕 AI Data Operations Business Analyst - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7717924456813086981>) | 2027 Start | - | 11 Dec 2026 |
+| TikTok | AI Data Operations Business Analyst - Project Intern (TikTok AI Data Service and Operations) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7717924456813086981>) | 2027 Start | - | 11 Dec 2026 |
 | Continental | Digital Transformation &amp; Analytics Intern | [Apply](<https://jobs.smartrecruiters.com/Continental/744000166582179>) | - | 11 Dec 2026 | 11 Dec 2026 |
 | AIA | Business Process Automation &amp; Digital Transformation Intern, Tied Distribution Operations | [Apply](<https://aia.wd3.myworkdayjobs.com/External/job/Singapore-SG-AIA-Singapore/Business-Process-Automation---Digital-Transformation-Intern--Tied-Distribution-Operations_JR-72542>) | - | 11 Dec 2026 | 11 Dec 2026 |
 | Shopee | Backend Engineer Intern, Marketplace Promotion (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222072/1>) | Spring 2027 | - | 11 Dec 2026 |
@@ -438,11 +438,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 16 details unavailable | 2 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 7 details unavailable | 4 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | ⚠️ Incomplete — previous listings retained; 35 details unavailable | 11 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -494,13 +494,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:analogdevices | Complete | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:broadcom | Complete | 0 |
+| workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -547,17 +547,17 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |
 | workable:qcp-group | Complete | 1 |
 | greenhouse:qualtrics | Complete | 0 |
-| workday:razer | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:razer | ⚠️ Incomplete — previous listings retained; 10 details unavailable | 7 |
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
-| workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:roche | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |

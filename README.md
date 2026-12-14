@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**291 current or undated listings · 8 older advertised periods · 39 employers with roles**
+**292 current or undated listings · 8 older advertised periods · 39 employers with roles**
 
-Last collection: **14 Dec 2026, 11:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **14 Dec 2026, 12:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -232,6 +232,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Machine Learning Engineer Intern (Global E-Commerce, Agentic Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7666289679172258101>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (Global E-Commerce) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7666291916020107573>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Machine Learning Engineer Intern (Global E-Commerce) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7666292282597591349>) | 2027 Start | - | 24 Sep 2026 |
+| ↳ | Logistics Risk Data Analyst Project Intern (TikTok Shop) - 2026 Start | [Apply](<https://lifeattiktok.com/search/7669999950226524421>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7667907655215073589>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667907101154429189>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | LLM Algorithm Research Scientist - Code AI intern (AI Innovation Center) - 2026 Soaring Star Talent Program | [Apply](<https://lifeattiktok.com/search/7594673408735349045>) | - | - | 24 Sep 2026 |
@@ -371,7 +372,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ↳ | AI Agent Project Intern (Open Platform) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | Data Analyst Project Intern (Measurement, CALM) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | Platform Governance Operations (AI) Project Intern (TikTok Shop) 2026 Start | 01 Dec 2026 | - |
-| ↳ | Logistics Risk Data Analyst Project Intern (TikTok Shop) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | Anti-Fraud Data Science Project Intern (TikTok Shop) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | AI Model and Agent Operation Project Intern (Business Integrity) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | AI Automation Project Intern (TnS-OPS-Automation &amp; Business Insights) - 2026 Start | 01 Dec 2026 | - |
@@ -417,7 +417,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ↳ | Internship: Group Operations &amp; Technology, Group Technology Services – Data Centre &amp; Disaster Recovery \[January - May 2026\] | 30 Nov 2026 | - |
 | HP | College Intern - Firmware Engineering | 30 Nov 2026 | - |
 | UOB | GenAI and Data Analytics Intern (Mar - July 2027) | 30 Nov 2026 | - |
-| EPOS | Sales Operations &amp; Automation Intern | 30 Nov 2026 | - |
 
 </details>
 
@@ -430,7 +429,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 2 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 0 |
-| bytedance:tiktok | Complete | 97 |
+| bytedance:tiktok | Complete | 98 |
 | bytedance:bytedance | Complete | 29 |
 | shopee:shopee | Complete | 40 |
 | sea:sea | Complete | 8 |
@@ -438,7 +437,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 6 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 11 details unavailable | 4 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
@@ -497,10 +496,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:broadcom | Complete | 0 |
+| workday:carrier | Complete | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -557,7 +556,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
-| workday:roche | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 0 |
+| workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |

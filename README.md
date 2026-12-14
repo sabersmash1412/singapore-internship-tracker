@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **292 current or undated listings · 8 older advertised periods · 39 employers with roles**
 
-Last collection: **14 Dec 2026, 15:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **14 Dec 2026, 15:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Micron | 🆕 Intern - Digital Automation and Solutions Team Robotics | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203>) | May to Dec 2027 / May 2027 to Apr 2028 | 14 Dec 2026 | 14 Dec 2026 |
 | Shopee | 🆕 Backend Engineer Intern, Agent Harness (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222518/1>) | Spring 2027 | - | 14 Dec 2026 |
 | Micron | Intern - NAND Product Engineering - Probe AI/ML | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401>) | Jan to May 2027 | 11 Dec 2026 | 11 Dec 2026 |
 | Shopee | Frontend Engineer Intern, Web FE Platform (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222193/1>) | Spring 2027 | - | 11 Dec 2026 |
@@ -49,7 +50,6 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Intern - Advanced Packaging Technology Development Process Integration | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Thales | IT Security Intern – Process Automation &amp; Analytics | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662>) | - | 01 Dec 2026 | 01 Dec 2026 |
 | Micron | Intern - HIG HBM Product &amp; System Engineering, Media Health Manufacturing | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471>) | - | 30 Nov 2026 | 30 Nov 2026 |
-| ↳ | Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HBM-Manufacturing-Data-Analytics---Automation-Technician_JR118541>) | - | 30 Nov 2026 | 30 Nov 2026 |
 | Agoda | \[Tech Cooperative Internship 2027\] Software Engineer in Back End intern (6 months) | [Apply](<https://job-boards.greenhouse.io/agoda/jobs/8416604>) | January – June 2027 / August – December 2027 | 30 Nov 2026 | 30 Nov 2026 |
 | Micron | Intern – Process Engineering Technician (CVD) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Process-Engineering-Technician--CVD-_JR117867>) | - | 27 Nov 2026 | 27 Nov 2026 |
 | ↳ | Intern - Probe Automation | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Probe-Automation_JR118503>) | - | 27 Nov 2026 | 27 Nov 2026 |
@@ -338,6 +338,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Micron | Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | 14 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - PVD Equipment | 14 Dec 2026 | - |
 | Grab | Intern, Software Engineer - Backend | 14 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | 13 Dec 2026 | - |
@@ -431,7 +432,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:drweng | Complete | 0 |
 | bytedance:tiktok | Complete | 99 |
 | bytedance:bytedance | Complete | 29 |
-| shopee:shopee | Complete | 40 |
+| shopee:shopee | Complete | 39 |
 | sea:sea | Complete | 8 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
@@ -440,7 +441,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:micron | ⚠️ Incomplete — previous listings retained; 17 details unavailable | 7 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
@@ -489,14 +490,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:verkada | Complete | 0 |
 | smartrecruiters:WesternDigital | Complete | 0 |
 | smartrecruiters:Wise | Complete | 0 |
-| smartrecruiters:AccorHotel | ⚠️ Incomplete — previous listings retained | 0 |
+| smartrecruiters:AccorHotel | Complete | 0 |
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
 | workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | Complete | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
@@ -535,7 +536,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:logitech | Complete | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
@@ -546,7 +547,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |
@@ -557,7 +558,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:spgi | Complete | 0 |
 | workday:salesforce | Complete | 0 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |

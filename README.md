@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **292 current or undated listings · 8 older advertised periods · 39 employers with roles**
 
-Last collection: **14 Dec 2026, 12:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **14 Dec 2026, 13:05 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -505,34 +505,34 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:CliffordChance | Complete | 0 |
 | greenhouse:cockroachlabs | Complete | 0 |
 | lever:coins | Complete | 0 |
-| workable:covergo | Complete | 0 |
+| workable:covergo | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:cursor | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:deepgram | Complete | 0 |
 | smartrecruiters:DeliveryHero | Complete | 0 |
 | workday:disney | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dyson | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:EgisGroup | Complete | 0 |
-| workable:epos | Complete | 0 |
+| workable:epos | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Eurofins | Complete | 0 |
 | smartrecruiters:Expeditors | Complete | 0 |
 | smartrecruiters:Experian | Complete | 0 |
 | smartrecruiters:Fastmarkets | Complete | 0 |
-| workable:first-circle | Complete | 0 |
+| workable:first-circle | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:flexport | Complete | 0 |
 | greenhouse:forter | Complete | 0 |
 | smartrecruiters:Freshworks | Complete | 0 |
-| workable:fundingsocieties | Complete | 3 |
+| workable:fundingsocieties | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
 | workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
-| workable:iglooinsure | Complete | 0 |
+| workday:hp | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 2 |
+| workable:iglooinsure | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 2 |
+| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
@@ -549,8 +549,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
-| workable:porsche-asia-pacific | Complete | 1 |
-| workable:qcp-group | Complete | 1 |
+| workable:porsche-asia-pacific | ⚠️ Incomplete — previous listings retained | 0 |
+| workable:qcp-group | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:qualtrics | Complete | 0 |
 | workday:razer | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:relex | Complete | 0 |
@@ -565,14 +565,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sonyglobal | Complete | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |
 | greenhouse:twilio | Complete | 0 |
 | greenhouse:workato | Complete | 1 |
 | greenhouse:xendit | Complete | 0 |
-| workable:youtrip | Complete | 1 |
+| workable:youtrip | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:zscaler | Complete | 0 |
 | successfactors:singtel | Complete | 4 |
 | successfactors:stengg | ⚠️ Incomplete — previous listings retained | 0 |

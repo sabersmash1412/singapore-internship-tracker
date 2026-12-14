@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**291 current or undated listings · 8 older advertised periods · 38 employers with roles**
+**292 current or undated listings · 8 older advertised periods · 39 employers with roles**
 
-Last collection: **15 Dec 2026, 05:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **15 Dec 2026, 06:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -90,6 +90,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | Backend Engineer Intern, Data Infrastructure - Big Data Platform (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02212745/1>) | Spring 2027 | - | 20 Nov 2026 |
 | ShopBack | IT Support Intern | [Apply](<https://jobs.lever.co/shopback-2/788b92bc-804a-4c4f-9448-203064c0448b>) | - | - | 20 Nov 2026 |
 | Sea | Security Operations Intern (6 months) | [Apply](<https://career.sea.com/position/J02211894>) | - | - | 20 Nov 2026 |
+| Salesforce | Summer 2027 Intern - AI Research | [Apply](<https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2>) | Summer 2027 | 15 Dec 2026 | 20 Nov 2026 |
 | PayPal | Software Engineer Intern - Backend | [Apply](<https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931>) | - | 18 Nov 2026 | 20 Nov 2026 |
 | ↳ | Full Stack Software Engineer Intern | [Apply](<https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930>) | - | 18 Nov 2026 | 20 Nov 2026 |
 | ↳ | Cybersecurity Risk Intern | [Apply](<https://paypal.wd1.myworkdayjobs.com/jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933>) | - | 07 Dec 2026 | 20 Nov 2026 |
@@ -357,7 +358,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ↳ | Internship: Group Risk Management, Group Market Risk Management, Analytics \[Jan to May 2027\] | 10 Dec 2026 | - |
 | ↳ | Internship: Group Risk Management, Group Data Management Office, Data Management and Data Analytics \[Jan to May 2027\] | 10 Dec 2026 | - |
 | ShopBack | Software Engineer Intern (H1 2027) | 09 Dec 2026 | - |
-| Salesforce | Summer 2027 Intern - AI Research | 09 Dec 2026 | - |
 | Coinbase | Software Engineer Intern | 09 Dec 2026 | - |
 | DRW | Quantitative Research Intern | 08 Dec 2026 | - |
 | Temasek | AI &amp; Analytics Intern, Financial Management (Jan - Jun 2027) | 07 Dec 2026 | - |
@@ -532,7 +532,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
-| workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:manulife | ⚠️ Incomplete — previous listings retained; 14 details unavailable | 2 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
@@ -553,9 +553,9 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:salesforce | Complete | 0 |
-| workday:sec | Complete | 0 |
-| workday:sanofi | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 0 |
+| workday:salesforce | Complete | 1 |
+| workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |

@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**292 current or undated listings · 8 older advertised periods · 39 employers with roles**
+**291 current or undated listings · 8 older advertised periods · 38 employers with roles**
 
-Last collection: **15 Dec 2026, 11:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **15 Dec 2026, 11:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -151,7 +151,6 @@ These roles remain listed in employer sources; confirm application availability 
 | Sea | Product Engineer Intern - Backend Focused | [Apply](<https://career.sea.com/position/J02195534>) | Jan 2027 Start | - | 01 Oct 2026 |
 | Micron | Intern - STPG Product System | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---STPG-Product-System_JR111189>) | - | 04 Dec 2026 | 29 Sep 2026 |
 | ByteDance | Security Analyst Project Intern (Global Corporate Security Operations Center) - 2027 Start | [Apply](<https://joinbytedance.com/search/7690422566842386693>) | 2027 Start | - | 29 Sep 2026 |
-| Temasek | AI &amp; Automation Intern, Procurement (Jan - Jun 2027) | [Apply](<https://jobs.temasek.com.sg/job/AI-&-Automation-Intern%2C-Procurement-%28Jan-Jun-2027%29-238891/1369203757/>) | Jan - Jun 2027 | 05 Dec 2026 | 28 Sep 2026 |
 | Singtel | Data Analyst Intern (Reporting &amp; Insights) | [Apply](<https://groupcareers.singtel.com/job/Data-Analyst-Intern-%28Reporting-&-Insights%29-Sing/1367826466/>) | - | 20 Nov 2026 | 28 Sep 2026 |
 | YouTrip | Data Analytics Intern | [Apply](<https://apply.workable.com/j/34787A0AE7>) | - | 07 Dec 2026 | 28 Sep 2026 |
 | Workato | Intern, Data Engineering | [Apply](<https://www.workato.com/careers?gh_jid=8731177002#open-roles>) | - | 02 Sep 2026 | 28 Sep 2026 |
@@ -338,6 +337,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Temasek | AI &amp; Automation Intern, Procurement (Jan - Jun 2027) | 15 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - Process Integration | 15 Dec 2026 | - |
 | ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 15 Dec 2026 | - |
 | QCP | Intern, Software QA Engineer (Jan - Jun 2027) | 14 Dec 2026 | - |
@@ -437,7 +437,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
-| apple:apple | Complete | 4 |
+| apple:apple | ⚠️ Incomplete — previous listings retained | 4 |
 | greenhouse:agoda | Complete | 1 |
 | ashby:airwallex | Complete | 0 |
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
@@ -491,7 +491,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:broadcom | Complete | 0 |
 | workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
@@ -531,7 +531,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained; 6 details unavailable | 2 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |
@@ -549,11 +549,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
-| workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:roche | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 1 |
-| workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sec | Complete | 0 |
+| workday:sanofi | ⚠️ Incomplete — previous listings retained; 7 details unavailable | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |

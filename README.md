@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **292 current or undated listings · 8 older advertised periods · 39 employers with roles**
 
-Last collection: **15 Dec 2026, 10:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **15 Dec 2026, 11:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -410,8 +410,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ↳ | Data Operations - AI Data Operations Project Intern (PGC &amp; Emerging Products) - 2026 Start (BS/MS） | 01 Dec 2026 | - |
 | ↳ | AI Data Project Intern (AI Data Service and Operations - Eco &amp; Social Creation) - 2026 Start (BS/MS) | 01 Dec 2026 | - |
 | ↳ | Data Analyst Project Intern (Safety Model Operations) - 2026 Start (BS/MS） | 01 Dec 2026 | - |
-| Jump Trading | Campus Python Software Engineer (Intern) | 01 Dec 2026 | - |
-| ↳ | Campus C++ Software Engineer (Intern) | 01 Dec 2026 | - |
 
 </details>
 
@@ -491,10 +489,10 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:blackrock | Complete | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | Complete | 0 |
+| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -520,7 +518,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 4 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
@@ -533,7 +531,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained; 6 details unavailable | 2 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |
@@ -571,7 +569,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:zscaler | Complete | 0 |
 | successfactors:singtel | Complete | 4 |
 | successfactors:stengg | ⚠️ Incomplete — previous listings retained | 0 |
-| successfactors:temasek | Complete | 1 |
+| successfactors:temasek | Complete | 0 |
 
 A failed source can leave older listings visible. Check the collection date above and confirm availability on the employer’s page.
 

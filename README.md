@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**291 current or undated listings · 8 older advertised periods · 38 employers with roles**
+**294 current or undated listings · 8 older advertised periods · 38 employers with roles**
 
-Last collection: **15 Dec 2026, 17:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **15 Dec 2026, 18:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Singtel | 🆕 AI Workforce Design Intern | [Apply](<https://groupcareers.singtel.com/job/AI-Workforce-Design-Intern-Sing/1371702966/>) | - | 15 Dec 2026 | 15 Dec 2026 |
 | Shopee | 🆕 Projects - Data Intern, SBS (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02201979/1>) | Spring 2027 | - | 15 Dec 2026 |
 | Micron | 🆕 Intern - Digital Automation and Solutions Team Robotics | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203>) | May to Dec 2027 / May 2027 to Apr 2028 | 14 Dec 2026 | 14 Dec 2026 |
 | Shopee | 🆕 Backend Engineer Intern, Agent Harness (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222518/1>) | Spring 2027 | - | 14 Dec 2026 |
@@ -183,7 +184,9 @@ These roles remain listed in employer sources; confirm application availability 
 | Micron | Intern, Facilities AI Engineering | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--Facilities-AI-Engineering_JR111170>) | Jan to Jun 2027 | 19 Nov 2026 | 24 Sep 2026 |
 | ↳ | Intern - F10 CVD PEE | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---F10-CVD-PEE_JR97726>) | - | 03 Aug 2026 | 24 Sep 2026 |
 | Apple | 2027 Apple Internship - Information Systems and Technology | [Apply](<https://jobs.apple.com/en-us/details/200675982-3278/2027-apple-internship-information-systems-and-technology>) | - | 04 Nov 2026 | 24 Sep 2026 |
-| GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern--AI-Driven-Process-Intern--Advanced-Process-Control-_JR-2502691>) | June 2026 Start | 12 Jan 2026 | 24 Sep 2026 |
+| GlobalFoundries | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Science-Park/Technology-Development-Engineer-Intern--Silicon-Photonics---Jan-Jun-2027-_JR-2604281>) | Jan-Jun 2027 | 27 Aug 2026 | 24 Sep 2026 |
+| ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Science-Park/Technology-Development-Engineer-Intern--Silicon-Photonics---Jan-Jun-2027-_JR-2604277-1>) | Jan-Jun 2027 | 27 Aug 2026 | 24 Sep 2026 |
+| ↳ | 2H University Intern - Process Integration | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Process-Integration_JR-2502758>) | June 2026 Start | 19 Jan 2026 | 24 Sep 2026 |
 | ↳ | 2H University Intern - FR CMOS Device Engineering | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/Intern---FR-CMOS_JR-2503753>) | - | 15 Jan 2026 | 24 Sep 2026 |
 | Applied Materials | College Intern - Process Integration | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern---Process-Integration_R2626676>) | - | 31 Aug 2026 | 24 Sep 2026 |
 | ↳ | College Intern - Process &amp; hardware development in PVD Al chambers for N3,N5 and more advanced nodes. | [Apply](<https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/College-Intern---Process---hardware-development-in-PVD-Al-chambers-for-N3-N5-and-more-advanced-nodes_R2626935>) | - | 07 Sep 2026 | 24 Sep 2026 |
@@ -337,19 +340,17 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | 15 Dec 2026 | - |
 | Jump Trading | Campus Quantitative Researcher (Intern) | 15 Dec 2026 | - |
 | Temasek | AI &amp; Automation Intern, Procurement (Jan - Jun 2027) | 15 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - Process Integration | 15 Dec 2026 | - |
-| ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 15 Dec 2026 | - |
 | QCP | Intern, Software QA Engineer (Jan - Jun 2027) | 14 Dec 2026 | - |
 | Shopee | Backend Engineer Intern, Engineering Infra - AZPE (Spring 2027) | 14 Dec 2026 | - |
 | Micron | Intern - HBM Manufacturing Data Analytics &amp; Automation Technician | 14 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern - PVD Equipment | 14 Dec 2026 | - |
 | Grab | Intern, Software Engineer - Backend | 14 Dec 2026 | - |
 | GlobalFoundries | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 13 Dec 2026 | - |
-| ↳ | 2H University Intern - Process Integration | 13 Dec 2026 | - |
 | ↳ | 2H University Intern - IP Program Management &amp; QA | 12 Dec 2026 | - |
-| ↳ | Technology Development Engineer Intern (Silicon Photonics) (Jan-Jun 2027) | 12 Dec 2026 | - |
 | UOB | AI Automation Intern (Dec to June 2027) | 11 Dec 2026 | - |
 | Temasek | Data &amp; Finance Intern, Finance (Governance &amp; Technology) - Jan - Jun 2027 | 11 Dec 2026 | - |
 | ↳ | Automation Intern, Financial Management (Jan - Jun 2027) | 11 Dec 2026 | - |
@@ -369,7 +370,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ByteDance | Network Engineer Intern (Network Infrastructure) - 2027 Start | 03 Dec 2026 | - |
 | Portcast | Data Analyst Intern | 03 Dec 2026 | - |
 | Bosch | Intern, HVAC AI Research | 02 Dec 2026 | - |
-| Temasek | RPA &amp; GenAI Automation Intern, Operations (Jan - Jun 2027) | 01 Dec 2026 | - |
 
 </details>
 
@@ -389,12 +389,12 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | ⚠️ Incomplete — previous listings retained | 1 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 6 details unavailable | 0 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 12 details unavailable | 4 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
 | apple:apple | Complete | 4 |
@@ -442,7 +442,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:verkada | Complete | 0 |
 | smartrecruiters:WesternDigital | Complete | 0 |
 | smartrecruiters:Wise | Complete | 0 |
-| smartrecruiters:AccorHotel | Complete | 0 |
+| smartrecruiters:AccorHotel | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
@@ -479,7 +479,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
 | workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:hp | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 1 |
+| workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
@@ -512,7 +512,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 1 |
-| workday:sec | Complete | 0 |
+| workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
@@ -527,7 +527,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:xendit | Complete | 0 |
 | workable:youtrip | Complete | 1 |
 | greenhouse:zscaler | Complete | 0 |
-| successfactors:singtel | Complete | 4 |
+| successfactors:singtel | Complete | 5 |
 | successfactors:stengg | ⚠️ Incomplete — previous listings retained | 0 |
 | successfactors:temasek | Complete | 0 |
 

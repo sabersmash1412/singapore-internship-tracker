@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**290 current or undated listings · 8 older advertised periods · 38 employers with roles**
+**291 current or undated listings · 8 older advertised periods · 38 employers with roles**
 
-Last collection: **15 Dec 2026, 14:02 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **15 Dec 2026, 14:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Shopee | 🆕 Projects - Data Intern, SBS (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02201979/1>) | Spring 2027 | - | 15 Dec 2026 |
 | Micron | 🆕 Intern - Digital Automation and Solutions Team Robotics | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203>) | May to Dec 2027 / May 2027 to Apr 2028 | 14 Dec 2026 | 14 Dec 2026 |
 | Shopee | 🆕 Backend Engineer Intern, Agent Harness (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222518/1>) | Spring 2027 | - | 14 Dec 2026 |
 | Micron | Intern - NAND Product Engineering - Probe AI/ML | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401>) | Jan to May 2027 | 11 Dec 2026 | 11 Dec 2026 |
@@ -397,14 +398,6 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ByteDance | Model Safety Policy Project Intern (AI Data &amp; Safety) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | Backend Software Engineer Project Intern (Data Platform, Data Management Suite) - 2026 Start | 01 Dec 2026 | - |
 | ↳ | AI Product Manager Project Intern (AI Data &amp; Safety) - 2026 Start (BS/MS) | 01 Dec 2026 | - |
-| TikTok | LLM Algorithm Research Scientist Code AI Intern (AI Innovation Center) - 2026 Start (PhD) | 01 Dec 2026 | - |
-| ↳ | Multimodal Algo Researcher Intern (AI Innovation Center) - 2026 Start (PhD) | 01 Dec 2026 | - |
-| ↳ | Machine Learning Engineer Intern (Trust &amp; Safety) - 2026 Start (PhD) | 01 Dec 2026 | - |
-| ↳ | Algorithm Engineer Intern (Global Live Operation Intelligence) - 2026 Start (PHD) | 01 Dec 2026 | - |
-| ↳ | Algorithm Engineer Intern (Global Live - Strategy) - 2026 Start (PhD) | 01 Dec 2026 | - |
-| ↳ | Backend Engineer Intern (TikTok Recommendation Architecture) - 2026 Start (PhD) | 01 Dec 2026 | - |
-| ↳ | AI Machine Learning Engineer Intern (TikTok Search) - 2026 Start (PhD) | 01 Dec 2026 | - |
-| ByteDance | Large Model Algorithm Engineer Intern (Data Model) - 2026 Start (PHD) | 01 Dec 2026 | - |
 
 </details>
 
@@ -419,7 +412,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:drweng | Complete | 0 |
 | bytedance:tiktok | Complete | 99 |
 | bytedance:bytedance | Complete | 29 |
-| shopee:shopee | Complete | 39 |
+| shopee:shopee | Complete | 40 |
 | sea:sea | Complete | 8 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
@@ -481,13 +474,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:aia | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:airalo | Complete | 0 |
 | greenhouse:airbnb | Complete | 0 |
-| workday:analogdevices | Complete | 0 |
+| workday:analogdevices | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:anthropic | Complete | 0 |
 | workday:autodesk | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:blackrock | Complete | 0 |
+| workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
-| workday:broadcom | Complete | 0 |
-| workday:carrier | Complete | 0 |
+| workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -513,14 +506,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained; 5 details unavailable | 4 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:kla | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 2 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |

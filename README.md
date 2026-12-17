@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **293 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **17 Dec 2026, 17:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **17 Dec 2026, 18:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -23,7 +23,7 @@ These roles remain listed in employer sources; confirm application availability 
 | Bosch | 🆕 Intern, Workshop Network Development &amp; Digital Excellence | [Apply](<https://jobs.smartrecruiters.com/BoschGroup/744000167591909>) | - | 17 Dec 2026 | 17 Dec 2026 |
 | Trust Bank | 🆕 Technology Intern (Backend Engineering) | [Apply](<https://job-boards.greenhouse.io/trustbank/jobs/8236742003>) | May 2027 – Aug 2027 | 16 Dec 2026 | 16 Dec 2026 |
 | Micron | 🆕 Intern - Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1>) | - | 15 Dec 2026 | 15 Dec 2026 |
-| Singtel | 🆕 AI Workforce Design Intern | [Apply](<https://groupcareers.singtel.com/job/AI-Workforce-Design-Intern-Sing/1371702966/>) | - | 15 Dec 2026 | 15 Dec 2026 |
+| Singtel | AI Workforce Design Intern | [Apply](<https://groupcareers.singtel.com/job/AI-Workforce-Design-Intern-Sing/1371702966/>) | - | 15 Dec 2026 | 15 Dec 2026 |
 | Shopee | Projects - Data Intern, SBS (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02201979/1>) | Spring 2027 | - | 15 Dec 2026 |
 | Micron | Intern - Digital Automation and Solutions Team Robotics | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203>) | May to Dec 2027 / May 2027 to Apr 2028 | 14 Dec 2026 | 14 Dec 2026 |
 | Shopee | Backend Engineer Intern, Agent Harness (Spring 2027) | [Apply](<https://careers.shopee.sg/job-detail/J02222518/1>) | Spring 2027 | - | 14 Dec 2026 |
@@ -485,11 +485,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained; 7 details unavailable | 1 |
+| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | Complete | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
@@ -506,7 +506,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workable:porsche-asia-pacific | Complete | 1 |
 | workable:qcp-group | Complete | 0 |
 | greenhouse:qualtrics | Complete | 0 |
-| workday:razer | ⚠️ Incomplete — previous listings retained; 7 details unavailable | 7 |
+| workday:razer | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
@@ -520,7 +520,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
 | workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:thales | ⚠️ Incomplete — previous listings retained; 13 details unavailable | 5 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |
 | greenhouse:twilio | Complete | 0 |

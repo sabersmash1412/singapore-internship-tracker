@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**291 current or undated listings · 8 older advertised periods · 39 employers with roles**
+**292 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **17 Dec 2026, 13:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **17 Dec 2026, 13:32 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,7 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Bosch | 🆕 Intern, Workshop Network Development &amp; Digital Excellence | [Apply](<https://jobs.smartrecruiters.com/BoschGroup/744000167591909>) | - | 17 Dec 2026 | 17 Dec 2026 |
 | Trust Bank | 🆕 Technology Intern (Backend Engineering) | [Apply](<https://job-boards.greenhouse.io/trustbank/jobs/8236742003>) | May 2027 – Aug 2027 | 16 Dec 2026 | 16 Dec 2026 |
 | Micron | 🆕 Intern - Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1>) | - | 15 Dec 2026 | 15 Dec 2026 |
 | Singtel | 🆕 AI Workforce Design Intern | [Apply](<https://groupcareers.singtel.com/job/AI-Workforce-Design-Intern-Sing/1371702966/>) | - | 15 Dec 2026 | 15 Dec 2026 |
@@ -389,11 +390,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 4 |
-| workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:uobgroup | ⚠️ Incomplete — previous listings retained; 6 details unavailable | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 18 details unavailable | 1 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | ⚠️ Incomplete — previous listings retained; 12 details unavailable | 5 |
+| workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | Complete | 1 |
 | amazon:amazon | Complete | 4 |
@@ -403,7 +404,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:bifrost | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:binance | Complete | 0 |
 | greenhouse:bitgo | Complete | 0 |
-| smartrecruiters:BoschGroup | Complete | 0 |
+| smartrecruiters:BoschGroup | Complete | 1 |
 | ashby:cantina | Complete | 0 |
 | smartrecruiters:CarousellGroup | Complete | 1 |
 | ashby:clickhouse | Complete | 0 |
@@ -512,7 +513,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 1 |
-| workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sec | Complete | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |

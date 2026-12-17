@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**292 current or undated listings · 8 older advertised periods · 40 employers with roles**
+**293 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **17 Dec 2026, 15:03 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **17 Dec 2026, 15:33 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -237,6 +237,7 @@ These roles remain listed in employer sources; confirm application availability 
 | ↳ | LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7667907101154429189>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | LLM Algorithm Research Scientist - Code AI intern (AI Innovation Center) - 2026 Soaring Star Talent Program | [Apply](<https://lifeattiktok.com/search/7594673408735349045>) | - | - | 24 Sep 2026 |
 | ↳ | Infrastructure Engineer Intern (TikTok Recommendation Architecture) - 2027 Start (PhD) | [Apply](<https://lifeattiktok.com/search/7667911662326761781>) | 2027 Start | - | 24 Sep 2026 |
+| ↳ | IPR Governance &amp; Data Analytics Project Intern (TikTok Shop) - 2026 Start (BS/MS) | [Apply](<https://lifeattiktok.com/search/7573984180993444149>) | 2026 Start | - | 24 Sep 2026 |
 | ↳ | Fullstack Software Engineer - Intern (TikTok Social) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665627693737511173>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Frontend Software Engineer Intern (Global Live Transaction) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7664843924874004741>) | 2027 Start | - | 24 Sep 2026 |
 | ↳ | Data Warehouse Engineer Intern (Data Platform, TikTok User Growth) - 2027 Start | [Apply](<https://lifeattiktok.com/search/7665271933388589317>) | 2027 Start | - | 24 Sep 2026 |
@@ -382,7 +383,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 2 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 0 |
-| bytedance:tiktok | Complete | 99 |
+| bytedance:tiktok | Complete | 100 |
 | bytedance:bytedance | Complete | 29 |
 | shopee:shopee | Complete | 40 |
 | sea:sea | Complete | 8 |
@@ -452,7 +453,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:blackrock | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:braze | Complete | 0 |
 | workday:broadcom | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:carrier | Complete | 0 |
+| workday:carrier | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:chalk | Complete | 0 |
 | workday:citi | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:CliffordChance | Complete | 0 |
@@ -463,7 +464,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:deepgram | Complete | 0 |
 | smartrecruiters:DeliveryHero | Complete | 0 |
 | workday:disney | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:dyson | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:dyson | Complete | 0 |
 | smartrecruiters:EgisGroup | Complete | 0 |
 | workable:epos | Complete | 0 |
 | smartrecruiters:Eurofins | Complete | 0 |
@@ -484,14 +485,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained; 5 details unavailable | 1 |
+| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
-| workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 1 |
+| workday:manulife | ⚠️ Incomplete — previous listings retained; 12 details unavailable | 2 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |
@@ -499,13 +500,13 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:MUFGInvestorServices | Complete | 0 |
 | greenhouse:newrelic | Complete | 0 |
 | smartrecruiters:NielsenIQ | Complete | 0 |
-| workday:paypal | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 4 |
+| workday:paypal | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:pingidentity | Complete | 0 |
 | greenhouse:pinterest | Complete | 0 |
 | workable:porsche-asia-pacific | Complete | 1 |
 | workable:qcp-group | Complete | 0 |
 | greenhouse:qualtrics | Complete | 0 |
-| workday:razer | ⚠️ Incomplete — previous listings retained; 11 details unavailable | 7 |
+| workday:razer | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |

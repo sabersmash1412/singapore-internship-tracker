@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**291 current or undated listings · 8 older advertised periods · 40 employers with roles**
+**294 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **18 Dec 2026, 16:04 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **18 Dec 2026, 16:34 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -20,6 +20,9 @@ These roles remain listed in employer sources; confirm application availability 
 
 | Company | Role | Apply | Period | Employer posted | First seen |
 | --- | --- | --- | --- | --- | --- |
+| Thales | 🆕 Software Engineer Intern (Embedded) | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer-Intern--Embedded-_R0349984>) | - | - | 18 Dec 2026 |
+| ↳ | 🆕 Software Engineer Intern (AI) | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/SINGAPORE/Software-Engineer-Intern--AI-_R0350757>) | - | - | 18 Dec 2026 |
+| ↳ | 🆕 Hardware Intern | [Apply](<https://thales.wd3.myworkdayjobs.com/Careers/job/SINGAPORE/Hardware-Intern_R0351771>) | - | - | 18 Dec 2026 |
 | Bosch | 🆕 Intern, Workshop Network Development &amp; Digital Excellence | [Apply](<https://jobs.smartrecruiters.com/BoschGroup/744000167591909>) | - | 17 Dec 2026 | 17 Dec 2026 |
 | Trust Bank | Technology Intern (Backend Engineering) | [Apply](<https://job-boards.greenhouse.io/trustbank/jobs/8236742003>) | May 2027 – Aug 2027 | 16 Dec 2026 | 16 Dec 2026 |
 | Micron | Intern - Data Scientist | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1>) | - | 15 Dec 2026 | 15 Dec 2026 |
@@ -383,7 +386,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | lever:shopback-2 | Complete | 2 |
 | greenhouse:temus | Complete | 0 |
 | greenhouse:drweng | Complete | 0 |
-| bytedance:tiktok | Complete | 99 |
+| bytedance:tiktok | ⚠️ Incomplete — previous listings retained | 0 |
 | bytedance:bytedance | Complete | 29 |
 | shopee:shopee | Complete | 40 |
 | sea:sea | Complete | 8 |
@@ -513,14 +516,14 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 1 |
-| workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sec | Complete | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:sentinellabs | Complete | 0 |
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
 | workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:thales | ⚠️ Incomplete — previous listings retained; 16 details unavailable | 8 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |
 | greenhouse:twilio | Complete | 0 |

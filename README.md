@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **295 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **18 Dec 2026, 21:35 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **18 Dec 2026, 22:04 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -396,7 +396,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:ocbc | Complete | 4 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 16 details unavailable | 2 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
@@ -488,7 +488,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
-| workday:jll | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
+| workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
@@ -496,8 +496,8 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 3 |
-| workday:mastercard | Complete | 0 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |
 | greenhouse:moloco | Complete | 0 |
@@ -514,7 +514,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:relex | Complete | 0 |
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
-| workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:roche | ⚠️ Incomplete — previous listings retained; 2 details unavailable | 0 |
 | workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
@@ -523,7 +523,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | smartrecruiters:SGS | Complete | 0 |
 | lever:shieldai | Complete | 0 |
 | greenhouse:smartlyio | Complete | 0 |
-| workday:sonyglobal | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:sonyglobal | Complete | 0 |
 | workday:thales | ⚠️ Incomplete — previous listings retained | 0 |
 | greenhouse:thetradedesk | Complete | 0 |
 | smartrecruiters:TheWonderfulCompany | Complete | 0 |

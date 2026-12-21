@@ -8,9 +8,9 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 <!-- INTERNSHIPS:START -->
 
-**296 current or undated listings · 8 older advertised periods · 40 employers with roles**
+**295 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **21 Dec 2026, 11:34 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **21 Dec 2026, 12:04 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -154,7 +154,6 @@ These roles remain listed in employer sources; confirm application availability 
 | Marvell | Quality Systems Intern - Bachelor's Degree Summer 2027 | [Apply](<https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Singapore/Quality-Systems-Intern---Bachelor-s-Degree_2603821>) | Summer 2027 | 01 Dec 2026 | 09 Oct 2026 |
 | Micron | Intern - HVM PEE Photo (AI) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---HVM-PEE-Photo--AI-_JR112979>) | - | 07 Dec 2026 | 08 Oct 2026 |
 | ↳ | Intern- PIE RAM (Agentic AI) | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--PIE-RAM--Agentic-AI-_JR112779>) | Jan to May 2027 | 11 Dec 2026 | 06 Oct 2026 |
-| Sea | Product Engineer Intern - Backend Focused | [Apply](<https://career.sea.com/position/J02195534>) | Jan 2027 Start | - | 01 Oct 2026 |
 | Marvell | Business Planning System Analyst Intern - Bachelor's Degree Summer 2027 | [Apply](<https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Singapore/Business-Planning-System-Analyst-Intern---Bachelor-s-Degree_2603816>) | Summer 2027 | 18 Dec 2026 | 30 Sep 2026 |
 | Micron | Intern - STPG Product System | [Apply](<https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---STPG-Product-System_JR111189>) | - | 04 Dec 2026 | 29 Sep 2026 |
 | ByteDance | Security Analyst Project Intern (Global Corporate Security Operations Center) - 2027 Start | [Apply](<https://joinbytedance.com/search/7690422566842386693>) | 2027 Start | - | 29 Sep 2026 |
@@ -342,6 +341,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 
 | Company | Role | Closed | Reason |
 | --- | --- | --- | --- |
+| Sea | Product Engineer Intern - Backend Focused | 21 Dec 2026 | - |
 | GlobalFoundries | 2H University Intern, AI-Driven Process Intern (Advanced Process Control) | 21 Dec 2026 | - |
 | ↳ | 2H University Intern - Process Integration | 21 Dec 2026 | - |
 | ↳ | 2H University Intern - PVD Equipment | 21 Dec 2026 | - |
@@ -397,7 +397,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:micron | ⚠️ Incomplete — previous listings retained; 18 details unavailable | 5 |
 | workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
 | amd:amd | ⚠️ Incomplete — previous listings retained | 0 |
 | amazon:amazon | Complete | 3 |
@@ -514,7 +514,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | ashby:replit | Complete | 0 |
 | greenhouse:ripple | Complete | 0 |
 | workday:roche | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:spgi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:spgi | Complete | 0 |
 | workday:salesforce | Complete | 1 |
 | workday:sec | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:sanofi | ⚠️ Incomplete — previous listings retained | 0 |

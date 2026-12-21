@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **296 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **21 Dec 2026, 12:34 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **21 Dec 2026, 13:05 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -393,11 +393,11 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:ocbc | Complete | 4 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:globalfoundries | ⚠️ Incomplete — previous listings retained; 15 details unavailable | 4 |
+| workday:amat | ⚠️ Incomplete — previous listings retained; 11 details unavailable | 3 |
+| workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:nxp | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:micron | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:nvidia | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:nvidia | Complete | 0 |
 | amd:amd | ⚠️ Incomplete — previous listings retained | 0 |
 | amazon:amazon | Complete | 3 |
 | apple:apple | Complete | 4 |
@@ -481,20 +481,20 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | greenhouse:gitlab | Complete | 0 |
 | greenhouse:grafanalabs | Complete | 0 |
 | ashby:harvey | Complete | 0 |
-| workday:hitachi | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:hitachi | ⚠️ Incomplete — previous listings retained; 3 details unavailable | 3 |
 | workday:hp | ⚠️ Incomplete — previous listings retained | 0 |
 | workable:iglooinsure | Complete | 0 |
-| workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
+| workday:illumina | Complete | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
 | workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:jci | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 1 |
+| workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | Complete | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:marvell | ⚠️ Incomplete — previous listings retained; 4 details unavailable | 3 |
+| workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:mastercard | ⚠️ Incomplete — previous listings retained | 0 |
 | lever:matchgroup | Complete | 0 |
 | greenhouse:mixpanel | Complete | 0 |

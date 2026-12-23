@@ -10,7 +10,7 @@ Coverage includes startups, smaller technology firms, multinational companies an
 
 **296 current or undated listings · 8 older advertised periods · 40 employers with roles**
 
-Last collection: **23 Dec 2026, 09:04 SGT**. Scheduled every 30 minutes; runs may be delayed.
+Last collection: **23 Dec 2026, 09:34 SGT**. Scheduled every 30 minutes; runs may be delayed.
 
 These roles remain listed in employer sources; confirm application availability and intake dates on the employer’s page.
 
@@ -391,7 +391,7 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | sea:sea | Complete | 7 |
 | govtech:internships | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:dbs | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:ocbc | Complete | 4 |
+| workday:ocbc | ⚠️ Incomplete — previous listings retained | 1 |
 | workday:uobgroup | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:amat | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:globalfoundries | ⚠️ Incomplete — previous listings retained | 0 |
@@ -486,12 +486,12 @@ Month ranges use their stated end month; H1/H2 end in June/December. For this di
 | workable:iglooinsure | Complete | 0 |
 | workday:illumina | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:Intuitive | Complete | 0 |
-| workday:jll | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
+| workday:jll | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:jci | ⚠️ Incomplete — previous listings retained | 0 |
-| workday:kla | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 2 |
+| workday:kla | ⚠️ Incomplete — previous listings retained | 0 |
 | ashby:langchain | Complete | 0 |
 | greenhouse:launchdarkly | Complete | 0 |
-| workday:logitech | ⚠️ Incomplete — previous listings retained; 1 details unavailable | 0 |
+| workday:logitech | ⚠️ Incomplete — previous listings retained | 0 |
 | smartrecruiters:LouisDreyfusCompany | Complete | 0 |
 | workday:manulife | ⚠️ Incomplete — previous listings retained | 0 |
 | workday:marvell | ⚠️ Incomplete — previous listings retained | 0 |
